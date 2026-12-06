@@ -23,32 +23,32 @@ import SectionHeading from '../../components/ui/SectionHeading';
 const NormalWebsite: React.FC = () => {
   const websiteTypes = [
     {
-      icon: <Building className="w-6 h-6 text-indigo-400" />,
+      icon: <Building className="w-6 h-6 text-indigo-600" />,
       title: 'Corporate & Business',
       desc: 'Authoritative online presence for consultancies, law firms, enterprises, and startups looking to build investor and client trust.',
     },
     {
-      icon: <Briefcase className="w-6 h-6 text-purple-400" />,
+      icon: <Briefcase className="w-6 h-6 text-purple-600" />,
       title: 'Creative Portfolios',
       desc: 'Visually immersive personal and agency showcase platforms highlighting past work, awards, and credentials.',
     },
     {
-      icon: <UtensilsCrossed className="w-6 h-6 text-pink-400" />,
+      icon: <UtensilsCrossed className="w-6 h-6 text-pink-600" />,
       title: 'Restaurants & Hospitality',
       desc: 'Elegant digital dining experiences with interactive menus, reservation booking integrations, and location mapping.',
     },
     {
-      icon: <Stethoscope className="w-6 h-6 text-cyan-400" />,
+      icon: <Stethoscope className="w-6 h-6 text-cyan-600" />,
       title: 'Healthcare & Clinics',
       desc: 'HIPAA-compliant, accessible clinic portals with practitioner profiles, patient resources, and appointment inquiries.',
     },
     {
-      icon: <GraduationCap className="w-6 h-6 text-emerald-400" />,
+      icon: <GraduationCap className="w-6 h-6 text-emerald-600" />,
       title: 'Education & Coaching',
       desc: 'Engaging educational platforms with syllabus listings, instructor bios, testimonials, and student inquiry funnels.',
     },
     {
-      icon: <HomeIcon className="w-6 h-6 text-amber-400" />,
+      icon: <HomeIcon className="w-6 h-6 text-amber-600" />,
       title: 'Real Estate & Property',
       desc: 'High-res property showcase platforms featuring filterable listings, floor plan previews, and direct lead generation.',
     },
@@ -56,22 +56,22 @@ const NormalWebsite: React.FC = () => {
 
   const benefits = [
     {
-      icon: <Search className="w-5 h-5 text-indigo-400" />,
+      icon: <Search className="w-5 h-5 text-indigo-600" />,
       title: 'Search Engine Optimization',
       desc: 'Clean semantic HTML, OpenGraph tags, and sitemaps designed for top Google search engine rankings.',
     },
     {
-      icon: <Zap className="w-5 h-5 text-cyan-400" />,
+      icon: <Zap className="w-5 h-5 text-cyan-600" />,
       title: 'Sub-Second Page Speeds',
       desc: 'Optimized bundle sizes, modern image formats (WebP/AVIF), and CDN caching for instantaneous loads.',
     },
     {
-      icon: <Smartphone className="w-5 h-5 text-purple-400" />,
+      icon: <Smartphone className="w-5 h-5 text-purple-600" />,
       title: 'Adaptive Mobile Design',
       desc: 'Pixel-perfect responsiveness across ultra-wide monitors, laptops, tablets, and smartphones.',
     },
     {
-      icon: <Shield className="w-5 h-5 text-emerald-400" />,
+      icon: <Shield className="w-5 h-5 text-emerald-600" />,
       title: 'Enterprise Security & SSL',
       desc: 'Hardened HTTP headers, SSL encryption, and form validation to safeguard your site and client inquiries.',
     },
@@ -91,46 +91,46 @@ const NormalWebsite: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           2. SERVICE INTRODUCTION & WHAT WE OFFER
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-b border-white/[0.06]">
+      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-3 block">
+              <span className="text-xs font-semibold uppercase tracking-wider text-indigo-600 mb-3 block">
                 Overview & Offerings
               </span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">
                 Your Digital Headquarters Built For Modern Standards
               </h2>
-              <div className="space-y-4 text-slate-300 text-base leading-relaxed font-light">
+              <div className="space-y-4 text-slate-700 text-base leading-relaxed font-light">
                 <p>
                   A normal or business website is the digital front door of your organization. It
                   determines whether potential clients perceive you as an established market leader
                   or an amateur operation within the first three seconds of landing on your page.
                 </p>
-                <p className="text-slate-400 text-sm">
+                <p className="text-slate-600 text-sm">
                   At RK Vertex, we do not build generic template-based sites. Every website is
-                  engineered with modular component architecture, elegant off-white typography,
+                  engineered with modular component architecture, crisp refined typography,
                   smooth scroll reveal interactions, and strong conversion architecture to turn
                   passive visitors into paying clients.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-indigo-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Custom UI/UX & Wireframing</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Custom UI/UX & Wireframing</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-indigo-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Interactive Animations</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Interactive Animations</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-indigo-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Contact Forms & Lead Capture</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Contact Forms & Lead Capture</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-indigo-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Analytics & Google Tag Setup</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Analytics & Google Tag Setup</span>
                 </div>
               </div>
             </div>
@@ -140,15 +140,15 @@ const NormalWebsite: React.FC = () => {
               {benefits.map((b) => (
                 <div
                   key={b.title}
-                  className="p-5 rounded-2xl bg-midnight-900/70 border border-white/[0.06] hover:border-indigo-500/30 transition-all"
+                  className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-indigo-300 transition-all"
                 >
                   <div className="flex items-center gap-3 mb-2">
-                    <div className="w-9 h-9 rounded-lg bg-white/[0.04] flex items-center justify-center">
+                    <div className="w-9 h-9 rounded-lg bg-slate-50 border border-slate-200/80 flex items-center justify-center">
                       {b.icon}
                     </div>
-                    <h4 className="text-base font-bold text-white">{b.title}</h4>
+                    <h4 className="text-base font-bold text-slate-900">{b.title}</h4>
                   </div>
-                  <p className="text-xs text-slate-400 leading-relaxed pl-12">{b.desc}</p>
+                  <p className="text-xs text-slate-600 leading-relaxed pl-12">{b.desc}</p>
                 </div>
               ))}
             </div>
@@ -159,7 +159,7 @@ const NormalWebsite: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           3. TYPES OF WEBSITES WE CREATE
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950/60">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-50/85">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             badge="Diverse Industry Applications"
@@ -171,15 +171,15 @@ const NormalWebsite: React.FC = () => {
             {websiteTypes.map((type) => (
               <div
                 key={type.title}
-                className="p-7 rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-indigo-500/30 hover:bg-white/[0.04] transition-all group"
+                className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-indigo-300 hover:shadow-[0_10px_25px_rgba(15,23,42,0.06)] transition-all group"
               >
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500/10 to-purple-500/10 border border-white/[0.08] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200/80 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
                   {type.icon}
                 </div>
-                <h4 className="text-lg font-bold text-white mb-2 group-hover:text-indigo-300 transition-colors">
+                <h4 className="text-lg font-bold text-slate-900 mb-2 group-hover:text-indigo-700 transition-colors">
                   {type.title}
                 </h4>
-                <p className="text-xs text-slate-400 leading-relaxed">{type.desc}</p>
+                <p className="text-xs text-slate-600 leading-relaxed">{type.desc}</p>
               </div>
             ))}
           </div>
@@ -189,19 +189,19 @@ const NormalWebsite: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           4. DEMO SHOWCASE GRID (DATA-DRIVEN & EDITABLE)
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2 block">
+              <span className="text-xs font-semibold uppercase tracking-wider text-indigo-600 mb-2 block">
                 Live Portfolio Demos
               </span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-white">
+              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900">
                 Normal Website Showcase Demos
               </h2>
-              <p className="text-slate-400 text-sm mt-2 max-w-xl">
+              <p className="text-slate-600 text-sm mt-2 max-w-xl">
                 Explore our sample live demo structures. Editable URL placeholders are maintained in{' '}
-                <code className="text-indigo-300 font-mono text-xs">src/data/services.ts</code>.
+                <code className="text-indigo-600 font-mono text-xs">src/data/services.ts</code>.
               </p>
             </div>
 
@@ -218,19 +218,19 @@ const NormalWebsite: React.FC = () => {
             {normalWebsiteDemos.map((demo, idx) => (
               <div
                 key={demo.title}
-                className="group rounded-2xl border border-white/[0.08] bg-midnight-900/70 overflow-hidden hover:border-indigo-500/40 hover:shadow-[0_10px_35px_rgba(99,102,241,0.15)] transition-all duration-300 flex flex-col justify-between"
+                className="group rounded-2xl border border-slate-200/90 bg-white shadow-sm overflow-hidden hover:border-indigo-300 hover:shadow-[0_12px_35px_rgba(99,102,241,0.12)] transition-all duration-300 flex flex-col justify-between"
               >
                 {/* Visual Preview / Placeholder Area */}
-                <div className="relative h-52 bg-gradient-to-br from-indigo-950/60 via-midnight-900 to-purple-950/40 p-6 flex flex-col justify-between overflow-hidden">
+                <div className="relative h-52 bg-gradient-to-br from-indigo-50 via-slate-50 to-purple-50 p-6 flex flex-col justify-between overflow-hidden border-b border-slate-200/70">
                   <div className="flex items-center justify-between z-10">
-                    <span className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+                    <span className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider rounded-full bg-white/95 text-indigo-700 border border-indigo-200 shadow-xs">
                       Demo 0{idx + 1}
                     </span>
                     <a
                       href={demo.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
+                      className="w-8 h-8 rounded-full bg-white/95 hover:bg-indigo-50 text-indigo-600 border border-slate-200 shadow-xs flex items-center justify-center transition-colors"
                       aria-label={`Open demo for ${demo.title}`}
                     >
                       <ExternalLink className="w-4 h-4" />
@@ -238,24 +238,24 @@ const NormalWebsite: React.FC = () => {
                   </div>
 
                   {/* Graphical Mockup Center */}
-                  <div className="absolute inset-0 flex items-center justify-center opacity-30 group-hover:opacity-60 group-hover:scale-105 transition-all duration-500">
-                    <div className="w-32 h-32 rounded-2xl border border-indigo-500/30 bg-indigo-600/10 flex items-center justify-center">
-                      <Laptop className="w-12 h-12 text-indigo-300" />
+                  <div className="absolute inset-0 flex items-center justify-center opacity-55 group-hover:opacity-85 group-hover:scale-105 transition-all duration-500">
+                    <div className="w-32 h-32 rounded-2xl border border-indigo-200 bg-white/80 flex items-center justify-center">
+                      <Laptop className="w-12 h-12 text-indigo-500" />
                     </div>
                   </div>
 
-                  <div className="z-10 text-[10px] text-slate-400 font-mono">
+                  <div className="z-10 text-[10px] text-slate-500 font-mono">
                     URL Placeholder: {demo.link}
                   </div>
                 </div>
 
                 {/* Content Box */}
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-indigo-300 transition-colors">
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-indigo-700 transition-colors">
                     {demo.title}
                   </h3>
 
-                  <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                  <p className="text-slate-600 text-sm leading-relaxed mb-6">
                     {demo.description}
                   </p>
 
@@ -263,7 +263,7 @@ const NormalWebsite: React.FC = () => {
                     href={demo.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full py-3 rounded-xl bg-white/[0.04] hover:bg-indigo-600/20 text-indigo-300 hover:text-white border border-indigo-500/30 font-semibold text-xs transition-all flex items-center justify-center gap-2"
+                    className="w-full py-3 rounded-xl bg-indigo-50/80 hover:bg-indigo-600 text-indigo-700 hover:text-white border border-indigo-200 hover:border-indigo-600 font-semibold text-xs transition-all flex items-center justify-center gap-2"
                   >
                     <span>View Demo Website</span>
                     <ExternalLink className="w-3.5 h-3.5" />
@@ -278,7 +278,7 @@ const NormalWebsite: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           PRICING SECTION – WEBSITE DEVELOPMENT PRICING
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950/60 border-t border-white/[0.06]">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-50/85 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             badge="Transparent Pricing"
@@ -357,13 +357,13 @@ const NormalWebsite: React.FC = () => {
                     key={plan.id}
                     className={`relative flex flex-col rounded-3xl border p-8 transition-all duration-300 ${
                       plan.isPopular
-                        ? 'bg-gradient-to-b from-indigo-950/60 to-midnight-900/80 border-indigo-500/50 shadow-[0_0_40px_rgba(99,102,241,0.2)]'
-                        : 'bg-midnight-900/60 border-white/[0.08] hover:border-indigo-500/30 hover:shadow-[0_8px_30px_rgba(99,102,241,0.12)]'
+                        ? 'bg-gradient-to-b from-indigo-50/90 to-white border-indigo-300 shadow-[0_14px_40px_rgba(99,102,241,0.12)]'
+                        : 'bg-white border-slate-200/90 shadow-xs hover:border-indigo-300 hover:shadow-[0_10px_30px_rgba(99,102,241,0.1)]'
                     }`}
                   >
                     {plan.isPopular && (
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                        <span className="px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-600/40">
+                        <span className="px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-600/30">
                           Recommended
                         </span>
                       </div>
@@ -371,16 +371,16 @@ const NormalWebsite: React.FC = () => {
 
                     {/* Plan Header */}
                     <div className="mb-6">
-                      <h3 className={`text-lg font-bold mb-1 ${plan.isPopular ? 'text-indigo-300' : 'text-white'}`}>
+                      <h3 className={`text-lg font-bold mb-1 ${plan.isPopular ? 'text-indigo-700' : 'text-slate-900'}`}>
                         {plan.name}
                       </h3>
-                      <p className="text-xs text-slate-400 leading-relaxed">{plan.description}</p>
+                      <p className="text-xs text-slate-600 leading-relaxed">{plan.description}</p>
                     </div>
 
                     {/* Price */}
-                    <div className="mb-7 pb-7 border-b border-white/[0.08]">
+                    <div className="mb-7 pb-7 border-b border-slate-200/80">
                       <div className="flex items-end gap-2">
-                        <span className="text-4xl font-extrabold text-white tracking-tight">{plan.price}</span>
+                        <span className="text-4xl font-extrabold text-slate-900 tracking-tight">{plan.price}</span>
                         {plan.period && (
                           <span className="text-sm text-slate-500 mb-1">{plan.period}</span>
                         )}
@@ -391,8 +391,8 @@ const NormalWebsite: React.FC = () => {
                     <ul className="space-y-3 mb-8 flex-1">
                       {plan.features.map((feature) => (
                         <li key={feature} className="flex items-start gap-2.5">
-                          <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? 'text-indigo-400' : 'text-indigo-500'}`} />
-                          <span className="text-sm text-slate-300">{feature}</span>
+                          <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? 'text-indigo-600' : 'text-indigo-500'}`} />
+                          <span className="text-sm text-slate-700">{feature}</span>
                         </li>
                       ))}
                     </ul>
@@ -402,8 +402,8 @@ const NormalWebsite: React.FC = () => {
                       to={`/contact?service=${encodeURIComponent(plan.serviceParam)}`}
                       className={`w-full py-3.5 rounded-xl font-semibold text-sm text-center transition-all flex items-center justify-center gap-2 ${
                         plan.isPopular
-                          ? 'bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-cyan-500 text-white shadow-lg shadow-indigo-600/30'
-                          : 'bg-white/[0.04] hover:bg-indigo-600/20 text-indigo-300 hover:text-white border border-indigo-500/30'
+                          ? 'bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-cyan-500 text-white shadow-lg shadow-indigo-600/25'
+                          : 'bg-indigo-50/80 hover:bg-indigo-600 text-indigo-700 hover:text-white border border-indigo-200 hover:border-indigo-600'
                       }`}
                     >
                       <span>{plan.ctaText}</span>
@@ -420,22 +420,22 @@ const NormalWebsite: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           5. CTA TO REQUEST A WEBSITE
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 bg-midnight-950/80 border-t border-white/[0.06]">
-        <div className="max-w-4xl mx-auto text-center rounded-3xl border border-white/10 bg-gradient-to-br from-indigo-950/40 via-midnight-900 to-purple-950/30 p-10 sm:p-14 backdrop-blur-xl">
-          <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2 block">
+      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
+        <div className="max-w-4xl mx-auto text-center rounded-3xl border border-slate-200/90 bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/70 p-10 sm:p-14 backdrop-blur-xl shadow-[0_20px_50px_rgba(15,23,42,0.07)]">
+          <span className="text-xs font-semibold uppercase tracking-wider text-indigo-600 mb-2 block">
             Start Your Project
           </span>
-          <h3 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+          <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
             Ready to Launch Your New Business Website?
           </h3>
-          <p className="text-slate-300 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
+          <p className="text-slate-600 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
             We will collaborate on your wireframes, refine your messaging, and launch a website you
             are proud to share with every client.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               to="/contact?service=Normal+Website"
-              className="px-8 py-4 rounded-xl font-semibold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-cyan-500 shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-2"
+              className="px-8 py-4 rounded-xl font-semibold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-cyan-500 shadow-lg shadow-indigo-600/25 transition-all flex items-center gap-2"
             >
               <span>Request Normal Website</span>
               <ArrowRight className="w-4 h-4" />
@@ -443,7 +443,7 @@ const NormalWebsite: React.FC = () => {
 
             <Link
               to="/services"
-              className="px-8 py-4 rounded-xl font-semibold text-slate-300 bg-white/[0.04] border border-white/10 hover:bg-white/[0.08] hover:text-white transition-all"
+              className="px-8 py-4 rounded-xl font-semibold text-slate-800 bg-white border border-slate-200 hover:bg-slate-50 hover:border-indigo-300 hover:text-indigo-700 shadow-xs transition-all"
             >
               <span>Back to Services</span>
             </Link>

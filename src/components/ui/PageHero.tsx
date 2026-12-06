@@ -20,12 +20,12 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
       i % 2 === 1 ? (
         <span
           key={i}
-          className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-purple-300 to-cyan-300 font-extrabold drop-shadow-[0_0_30px_rgba(99,102,241,0.35)]"
+          className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-purple-600 to-cyan-600 font-extrabold"
         >
           {part}
         </span>
       ) : (
-        <span key={i} className="text-white">
+        <span key={i} className="text-slate-900">
           {part}
         </span>
       )
@@ -35,12 +35,12 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
   return (
 <section className="relative overflow-hidden pt-0 pb-16 md:pb-20 lg:pb-2">  
         {/* Gradient Mesh Background */}
-      <div className="absolute inset-0 bg-gradient-mesh opacity-60" />
+      <div className="absolute inset-0 bg-gradient-mesh opacity-90" />
 
       {/* Decorative Floating Orbs */}
-      <div className="absolute top-10 left-[10%] w-72 h-72 rounded-full bg-indigo-600/15 blur-[120px] animate-float pointer-events-none" />
-      <div className="absolute bottom-5 right-[15%] w-96 h-96 rounded-full bg-purple-600/12 blur-[130px] animate-float-delayed pointer-events-none" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] rounded-full bg-cyan-500/10 blur-[150px] animate-float-slow pointer-events-none" />
+      <div className="absolute top-10 left-[10%] w-72 h-72 rounded-full bg-indigo-400/15 blur-[120px] animate-float pointer-events-none" />
+      <div className="absolute bottom-5 right-[15%] w-96 h-96 rounded-full bg-purple-400/12 blur-[130px] animate-float-delayed pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] rounded-full bg-sky-400/10 blur-[150px] animate-float-slow pointer-events-none" />
 
       {/* Small Accent Orbs */}
       <motion.div
@@ -90,9 +90,9 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
             initial={{ opacity: 0, y: 20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="inline-flex items-center gap-2 mb-6 px-5 py-2 text-xs font-semibold tracking-wider uppercase rounded-full bg-gradient-to-r from-indigo-500/15 via-purple-500/15 to-cyan-500/15 text-indigo-300 border border-indigo-500/30 shadow-[0_0_20px_rgba(99,102,241,0.2)]"
+            className="inline-flex items-center gap-2 mb-6 px-5 py-2 text-xs font-semibold tracking-wider uppercase rounded-full bg-indigo-50/90 text-indigo-700 border border-indigo-200/80 shadow-sm"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-cyan-500 animate-pulse" />
             <span>{badge}</span>
           </motion.span>
         )}
@@ -102,7 +102,7 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight text-white"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight text-slate-900"
         >
           {renderTitle()}
         </motion.h1>
@@ -112,14 +112,14 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-light"
+          className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-light"
         >
           {subtitle}
         </motion.p>
       </div>
 
       {/* Bottom Fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#030712] to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#fcfcfd] to-transparent pointer-events-none" />
     </section>
   );
 };

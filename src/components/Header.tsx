@@ -273,11 +273,10 @@ const Header: React.FC = () => {
 
   return (
     <header
-      className={`glass-nav fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-[#030712]/90 backdrop-blur-2xl shadow-xl shadow-black/50 border-b border-indigo-500/20"
-          : "bg-[#030712]/50 backdrop-blur-md border-b border-white/[0.05]"
-      }`}
+      className={`glass-nav fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled
+          ? "bg-white/95 backdrop-blur-2xl shadow-lg shadow-slate-900/[0.06] border-b border-slate-200"
+          : "bg-white/80 backdrop-blur-md border-b border-slate-200/70"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
@@ -305,11 +304,10 @@ const Header: React.FC = () => {
                   <div className="flex items-center">
                     <Link
                       to={link.to}
-                      className={`pl-4 pr-1 py-2 rounded-l-lg text-sm font-medium transition-colors duration-200 ${
-                        isActive(link.to)
-                          ? "text-indigo-400 font-semibold drop-shadow-[0_0_10px_rgba(99,102,241,0.4)]"
-                          : "text-slate-300 hover:text-white"
-                      }`}
+                      className={`pl-4 pr-1 py-2 rounded-l-lg text-sm font-medium transition-colors duration-200 ${isActive(link.to)
+                          ? "text-indigo-600 font-semibold"
+                          : "text-slate-600 hover:text-slate-900"
+                        }`}
                     >
                       {link.label}
                     </Link>
@@ -318,16 +316,14 @@ const Header: React.FC = () => {
                       onClick={toggleDropdown}
                       aria-label="Toggle Services dropdown"
                       aria-expanded={dropdownOpen}
-                      className={`pl-0.5 pr-3 py-2 rounded-r-lg transition-colors duration-200 ${
-                        isActive(link.to)
-                          ? "text-indigo-400"
-                          : "text-slate-300 hover:text-white"
-                      }`}
+                      className={`pl-0.5 pr-3 py-2 rounded-r-lg transition-colors duration-200 ${isActive(link.to)
+                          ? "text-indigo-600"
+                          : "text-slate-600 hover:text-slate-900"
+                        }`}
                     >
                       <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${
-                          dropdownOpen ? "rotate-180" : ""
-                        }`}
+                        className={`w-4 h-4 transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
                   </div>
@@ -339,7 +335,7 @@ const Header: React.FC = () => {
                         initial="hidden"
                         animate="visible"
                         exit="exit"
-                        className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[350px] max-w-[calc(100vw-2rem)] rounded-2xl border border-indigo-500/30 bg-[#060b18] shadow-2xl shadow-indigo-950/60 p-4"
+                        className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[350px] max-w-[calc(100vw-2rem)] rounded-2xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/10 p-4"
                       >
                         {!selectedDesktopCat ? (
                           /* Level 1: Vertical List of Main Service Categories Only */
@@ -351,28 +347,28 @@ const Header: React.FC = () => {
                                 onClick={() =>
                                   setActiveDesktopCategory(cat.title)
                                 }
-                                className="w-full text-left flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl border border-white/[0.06] bg-white/[0.02] hover:border-indigo-500/35 hover:bg-indigo-500/10 transition-all group"
+                                className="w-full text-left flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl border border-slate-200/80 bg-slate-50/70 hover:border-indigo-300 hover:bg-indigo-50/70 transition-all group"
                               >
                                 <span className="flex items-center gap-3 min-w-0">
-                                  <span className="flex items-center justify-center w-9 h-9 shrink-0 rounded-lg bg-gradient-to-br from-indigo-500/20 to-purple-500/20 text-indigo-400 group-hover:from-indigo-500/35 group-hover:to-cyan-500/35 transition-colors border border-indigo-500/25">
+                                  <span className="flex items-center justify-center w-9 h-9 shrink-0 rounded-lg bg-gradient-to-br from-indigo-50 to-purple-50 text-indigo-600 group-hover:from-indigo-100 group-hover:to-cyan-100 transition-colors border border-indigo-200/70">
                                     {cat.icon}
                                   </span>
-                                  <span className="text-sm font-semibold text-white group-hover:text-indigo-300 transition-colors">
+                                  <span className="text-sm font-semibold text-slate-900 group-hover:text-indigo-700 transition-colors">
                                     {cat.title}
                                   </span>
                                 </span>
-                                <ChevronRight className="w-4 h-4 shrink-0 text-slate-400 group-hover:text-indigo-400 group-hover:translate-x-0.5 transition-all" />
+                                <ChevronRight className="w-4 h-4 shrink-0 text-slate-400 group-hover:text-indigo-600 group-hover:translate-x-0.5 transition-all" />
                               </button>
                             ))}
                           </div>
                         ) : (
                           /* Level 2: Vertical List of Selected Category Subcategories */
                           <div className="space-y-3">
-                            <div className="pb-3 border-b border-white/[0.08] space-y-2.5">
+                            <div className="pb-3 border-b border-slate-200/80 space-y-2.5">
                               <button
                                 type="button"
                                 onClick={() => setActiveDesktopCategory(null)}
-                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-cyan-400 transition-colors"
+                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-700 transition-colors"
                               >
                                 <ArrowLeft className="w-3.5 h-3.5" />
                                 <span>Back to Categories</span>
@@ -383,10 +379,10 @@ const Header: React.FC = () => {
                                 onClick={closeDesktopDropdownImmediate}
                                 className="flex items-center gap-2.5 group"
                               >
-                                <span className="flex items-center justify-center w-8 h-8 shrink-0 rounded-lg bg-gradient-to-br from-indigo-500/20 to-purple-500/20 text-indigo-400 border border-indigo-500/25">
+                                <span className="flex items-center justify-center w-8 h-8 shrink-0 rounded-lg bg-gradient-to-br from-indigo-50 to-purple-50 text-indigo-600 border border-indigo-200/70">
                                   {selectedDesktopCat.icon}
                                 </span>
-                                <span className="text-sm font-semibold text-white group-hover:text-indigo-300 transition-colors">
+                                <span className="text-sm font-semibold text-slate-900 group-hover:text-indigo-700 transition-colors">
                                   {selectedDesktopCat.title}
                                 </span>
                               </Link>
@@ -399,15 +395,15 @@ const Header: React.FC = () => {
                                     <Link
                                       to={sub.to}
                                       onClick={closeDesktopDropdownImmediate}
-                                      className="flex items-center justify-between gap-2.5 px-3.5 py-2.5 rounded-xl border border-white/[0.06] bg-white/[0.02] hover:border-indigo-500/35 hover:bg-indigo-500/10 text-xs font-medium text-slate-300 hover:text-white transition-all group"
+                                      className="flex items-center justify-between gap-2.5 px-3.5 py-2.5 rounded-xl border border-slate-200/80 bg-slate-50/70 hover:border-indigo-300 hover:bg-indigo-50/70 text-xs font-medium text-slate-700 hover:text-indigo-700 transition-all group"
                                     >
                                       <span className="flex items-center gap-2.5">
-                                        <span className="text-indigo-400 shrink-0">
+                                        <span className="text-indigo-600 shrink-0">
                                           {subItemIcon(sub.to)}
                                         </span>
                                         <span>{sub.label}</span>
                                       </span>
-                                      <ChevronRight className="w-3.5 h-3.5 shrink-0 text-slate-500 group-hover:text-indigo-400 group-hover:translate-x-0.5 transition-all" />
+                                      <ChevronRight className="w-3.5 h-3.5 shrink-0 text-slate-400 group-hover:text-indigo-600 group-hover:translate-x-0.5 transition-all" />
                                     </Link>
                                   </li>
                                 ))}
@@ -417,14 +413,14 @@ const Header: React.FC = () => {
                         )}
 
                         {/* bottom bar */}
-                        <div className="mt-4 pt-3.5 border-t border-white/[0.08] flex items-center justify-between gap-2">
-                          <p className="text-xs text-slate-400">
+                        <div className="mt-4 pt-3.5 border-t border-slate-200/80 flex items-center justify-between gap-2">
+                          <p className="text-xs text-slate-500">
                             Explore all our digital services
                           </p>
                           <Link
                             to="/services"
                             onClick={closeDesktopDropdownImmediate}
-                            className="flex items-center gap-1 text-xs font-semibold text-indigo-400 hover:text-cyan-400 transition-colors shrink-0"
+                            className="flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-700 transition-colors shrink-0"
                           >
                             View All Services
                             <ArrowRight className="w-3 h-3" />
@@ -439,11 +435,10 @@ const Header: React.FC = () => {
                 <Link
                   key={link.label}
                   to={link.to}
-                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${
-                    isActive(link.to)
-                      ? "text-indigo-400 font-semibold drop-shadow-[0_0_10px_rgba(99,102,241,0.4)]"
-                      : "text-slate-300 hover:text-white"
-                  }`}
+                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${isActive(link.to)
+                      ? "text-indigo-600 font-semibold"
+                      : "text-slate-600 hover:text-slate-900"
+                    }`}
                 >
                   {link.label}
                 </Link>
@@ -466,7 +461,7 @@ const Header: React.FC = () => {
               onClick={() =>
                 mobileOpen ? closeMobileMenu() : setMobileOpen(true)
               }
-              className="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+              className="lg:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
               aria-label="Toggle menu"
             >
               {mobileOpen ? (
@@ -490,10 +485,10 @@ const Header: React.FC = () => {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="fixed inset-0 top-0 z-40 bg-[#030712]/98 backdrop-blur-2xl lg:hidden overflow-y-auto border-l border-indigo-500/20"
+            className="fixed inset-0 top-0 z-40 bg-white/98 backdrop-blur-2xl lg:hidden overflow-y-auto border-l border-slate-200"
           >
             {/* close button at the top */}
-            <div className="flex items-center justify-between px-4 h-16 border-b border-white/[0.08]">
+            <div className="flex items-center justify-between px-4 h-16 border-b border-slate-200">
               <Link to="/" onClick={closeMobileMenu} className="flex-shrink-0">
                 <img
                   src={Logo}
@@ -503,7 +498,7 @@ const Header: React.FC = () => {
               </Link>
               <button
                 onClick={closeMobileMenu}
-                className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+                className="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
                 aria-label="Close menu"
               >
                 <X className="w-6 h-6" />
@@ -529,17 +524,15 @@ const Header: React.FC = () => {
                           return !prev;
                         });
                       }}
-                      className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-lg font-medium transition-colors ${
-                        isActive(link.to)
-                          ? "text-indigo-400 bg-indigo-500/15"
-                          : "text-slate-300 hover:text-white hover:bg-white/5"
-                      }`}
+                      className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-lg font-medium transition-colors ${isActive(link.to)
+                          ? "text-indigo-600 bg-indigo-50"
+                          : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
+                        }`}
                     >
                       {link.label}
                       <ChevronDown
-                        className={`w-5 h-5 transition-transform duration-300 ${
-                          servicesExpanded ? "rotate-180" : ""
-                        }`}
+                        className={`w-5 h-5 transition-transform duration-300 ${servicesExpanded ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
 
@@ -569,10 +562,10 @@ const Header: React.FC = () => {
                                   onClick={() =>
                                     setActiveMobileCategory(cat.title)
                                   }
-                                  className="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-white hover:bg-indigo-500/15 transition-colors text-left"
+                                  className="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-slate-900 hover:bg-indigo-50 transition-colors text-left"
                                 >
                                   <span className="flex items-center gap-3">
-                                    <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400">
+                                    <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-200/70">
                                       {cat.icon}
                                     </span>
                                     <span className="text-sm font-semibold">
@@ -588,7 +581,7 @@ const Header: React.FC = () => {
                                 <button
                                   type="button"
                                   onClick={() => setActiveMobileCategory(null)}
-                                  className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors"
+                                  className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-700 transition-colors"
                                 >
                                   <ArrowLeft className="w-3.5 h-3.5" />
                                   <span>Back to Categories</span>
@@ -597,9 +590,9 @@ const Header: React.FC = () => {
                                 <Link
                                   to={selectedMobileCat.to}
                                   onClick={() => setMobileOpen(false)}
-                                  className="flex items-center gap-3 px-3 py-2 rounded-lg text-white hover:bg-indigo-500/15 transition-colors"
+                                  className="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-900 hover:bg-indigo-50 transition-colors"
                                 >
-                                  <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400">
+                                  <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-200/70">
                                     {selectedMobileCat.icon}
                                   </span>
                                   <span className="text-sm font-semibold">
@@ -614,7 +607,7 @@ const Header: React.FC = () => {
                                         <Link
                                           to={sub.to}
                                           onClick={() => setMobileOpen(false)}
-                                          className="flex items-center gap-2 text-sm text-slate-400 hover:text-indigo-400 py-1.5 transition-colors"
+                                          className="flex items-center gap-2 text-sm text-slate-600 hover:text-indigo-600 py-1.5 transition-colors"
                                         >
                                           {subItemIcon(sub.to)}
                                           {sub.label}
@@ -641,11 +634,10 @@ const Header: React.FC = () => {
                     <Link
                       to={link.to}
                       onClick={() => setMobileOpen(false)}
-                      className={`block px-4 py-3 rounded-xl text-lg font-medium transition-colors ${
-                        isActive(link.to)
-                          ? "text-indigo-400 bg-indigo-500/15"
-                          : "text-slate-300 hover:text-white hover:bg-white/5"
-                      }`}
+                      className={`block px-4 py-3 rounded-xl text-lg font-medium transition-colors ${isActive(link.to)
+                          ? "text-indigo-600 bg-indigo-50"
+                          : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
+                        }`}
                     >
                       {link.label}
                     </Link>

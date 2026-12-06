@@ -5,7 +5,7 @@ import AmbientBackground from './ui/AmbientBackground'
 
 const Layout = () => {
   return (
-    <div className="relative min-h-screen flex flex-col bg-[#030712] text-slate-100 overflow-x-hidden selection:bg-indigo-500/30 selection:text-white">
+    <div className="relative min-h-screen flex flex-col bg-[#fcfcfd] text-slate-900 overflow-x-hidden selection:bg-indigo-500/20 selection:text-indigo-950">
       {/* Global Ambient Animated Technology Background */}
       <AmbientBackground />
 

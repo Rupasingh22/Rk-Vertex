@@ -73,23 +73,23 @@ const LogoDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           2. SERVICE INTRODUCTION
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-b border-white/[0.06]">
+      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-semibold uppercase tracking-wider text-purple-400 mb-3 block">
+              <span className="text-xs font-semibold uppercase tracking-wider text-purple-600 mb-3 block">
                 Visual Identity Engineering
               </span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">
                 Crafting Logos That Stand The Test of Time
               </h2>
-              <div className="space-y-4 text-slate-300 text-base leading-relaxed font-light">
+              <div className="space-y-4 text-slate-700 text-base leading-relaxed font-light">
                 <p>
                   A great logo is simple, distinctive, memorable, and enduring. In a world saturated
                   with digital noise, an iconic logo instantly communicates your quality and values
                   to prospective clients.
                 </p>
-                <p className="text-slate-400 text-sm">
+                <p className="text-slate-600 text-sm">
                   We don't use automated logo makers or stock icons. Every concept is originated
                   through custom vector sketching, color psychology theory, and precise typographic
                   pairing. When we hand off your logo, you receive comprehensive master vector files
@@ -99,57 +99,57 @@ const LogoDesign: React.FC = () => {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span className="text-sm text-slate-200">100% Vector Source Files</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0" />
+                  <span className="text-sm text-slate-800">100% Vector Source Files</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Light & Dark Mode Formats</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Light & Dark Mode Formats</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Color Palette & Font Pairing</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Color Palette & Font Pairing</span>
                 </div>
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span className="text-sm text-slate-200">Full Commercial Copyright</span>
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0" />
+                  <span className="text-sm text-slate-800">Full Commercial Copyright</span>
                 </div>
               </div>
             </div>
 
             {/* Right Visual Features */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              <div className="p-5 rounded-2xl bg-midnight-900/80 border border-white/[0.06] text-center">
-                <div className="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mx-auto mb-3">
+              <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs text-center">
+                <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mx-auto mb-3">
                   <Type className="w-5 h-5" />
                 </div>
-                <div className="text-sm font-bold text-white mb-1">Custom Typography</div>
-                <div className="text-xs text-slate-400">Hand-tuned lettering & kerning</div>
+                <div className="text-sm font-bold text-slate-900 mb-1">Custom Typography</div>
+                <div className="text-xs text-slate-600">Hand-tuned lettering & kerning</div>
               </div>
 
-              <div className="p-5 rounded-2xl bg-midnight-900/80 border border-white/[0.06] text-center">
-                <div className="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center mx-auto mb-3">
+              <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs text-center">
+                <div className="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mx-auto mb-3">
                   <Sliders className="w-5 h-5" />
                 </div>
-                <div className="text-sm font-bold text-white mb-1">Color Systems</div>
-                <div className="text-xs text-slate-400">CMYK, RGB & digital HEX tokens</div>
+                <div className="text-sm font-bold text-slate-900 mb-1">Color Systems</div>
+                <div className="text-xs text-slate-600">CMYK, RGB & digital HEX tokens</div>
               </div>
 
-              <div className="p-5 rounded-2xl bg-midnight-900/80 border border-white/[0.06] text-center">
-                <div className="w-10 h-10 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center mx-auto mb-3">
+              <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs text-center">
+                <div className="w-10 h-10 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center mx-auto mb-3">
                   <FileImage className="w-5 h-5" />
                 </div>
-                <div className="text-sm font-bold text-white mb-1">Infinite Scalability</div>
-                <div className="text-xs text-slate-400">Lossless vector mathematical paths</div>
+                <div className="text-sm font-bold text-slate-900 mb-1">Infinite Scalability</div>
+                <div className="text-xs text-slate-600">Lossless vector mathematical paths</div>
               </div>
 
-              <div className="p-5 rounded-2xl bg-midnight-900/80 border border-white/[0.06] text-center">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mx-auto mb-3">
+              <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs text-center">
+                <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto mb-3">
                   <Award className="w-5 h-5" />
                 </div>
-                <div className="text-sm font-bold text-white mb-1">Brand Guideline Book</div>
-                <div className="text-xs text-slate-400">Usage rules and placement guide</div>
+                <div className="text-sm font-bold text-slate-900 mb-1">Brand Guideline Book</div>
+                <div className="text-xs text-slate-600">Usage rules and placement guide</div>
               </div>
             </div>
           </div>
@@ -159,7 +159,7 @@ const LogoDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           3. LOGO DESIGN PROCESS
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950/60">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-50/85">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             badge="The Design Lifecycle"
@@ -171,14 +171,14 @@ const LogoDesign: React.FC = () => {
             {logoProcess.map((proc) => (
               <div
                 key={proc.step}
-                className="p-7 rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-purple-500/30 transition-all flex flex-col justify-between"
+                className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-purple-300 transition-all flex flex-col justify-between"
               >
                 <div>
-                  <div className="text-3xl font-extrabold text-purple-400/40 font-mono mb-4">
+                  <div className="text-3xl font-extrabold text-purple-500/40 font-mono mb-4">
                     {proc.step}
                   </div>
-                  <h4 className="text-lg font-bold text-white mb-2">{proc.title}</h4>
-                  <p className="text-xs text-slate-400 leading-relaxed">{proc.desc}</p>
+                  <h4 className="text-lg font-bold text-slate-900 mb-2">{proc.title}</h4>
+                  <p className="text-xs text-slate-600 leading-relaxed">{proc.desc}</p>
                 </div>
               </div>
             ))}
@@ -189,19 +189,19 @@ const LogoDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           4. LOGO SHOWCASE GALLERY WITH LIGHTBOX (DATA-DRIVEN)
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-wider text-purple-400 mb-2 block">
+              <span className="text-xs font-semibold uppercase tracking-wider text-purple-600 mb-2 block">
                 Brand Gallery
               </span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-white">
+              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900">
                 Logo Portfolio Showcase
               </h2>
-              <p className="text-slate-400 text-sm mt-2 max-w-xl">
+              <p className="text-slate-600 text-sm mt-2 max-w-xl">
                 Click any logo card to inspect in full-screen lightbox. Data is easily updated in{' '}
-                <code className="text-purple-300 font-mono text-xs">src/data/portfolio.ts</code>.
+                <code className="text-purple-700 font-mono text-xs">src/data/portfolio.ts</code>.
               </p>
             </div>
 
@@ -220,17 +220,17 @@ const LogoDesign: React.FC = () => {
               <div
                 key={item.title}
                 onClick={() => openLightbox(idx)}
-                className="group relative rounded-2xl border border-white/[0.08] bg-midnight-900/80 p-8 hover:border-purple-500/40 hover:shadow-[0_10px_35px_rgba(139,92,246,0.2)] transition-all duration-300 cursor-pointer flex flex-col items-center justify-center text-center min-h-[260px] overflow-hidden"
+                className="group relative rounded-2xl border border-slate-200/90 bg-white shadow-sm p-8 hover:border-purple-300 hover:shadow-[0_12px_35px_rgba(139,92,246,0.12)] transition-all duration-300 cursor-pointer flex flex-col items-center justify-center text-center min-h-[260px] overflow-hidden"
               >
                 {/* Background Shimmer */}
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-950/20 via-transparent to-cyan-950/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-50/70 via-transparent to-cyan-50/70 opacity-0 group-hover:opacity-100 transition-opacity" />
 
                 {/* Vector Brand Placeholder Emblem */}
-                <div className="w-24 h-24 rounded-2xl bg-gradient-to-tr from-purple-600/20 to-cyan-500/20 border border-white/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <PenTool className="w-10 h-10 text-purple-300" />
+                <div className="w-24 h-24 rounded-2xl bg-gradient-to-tr from-purple-50 to-cyan-50 border border-purple-200/80 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <PenTool className="w-10 h-10 text-purple-600" />
                 </div>
 
-                <h4 className="text-lg font-bold text-white group-hover:text-purple-300 transition-colors z-10">
+                <h4 className="text-lg font-bold text-slate-900 group-hover:text-purple-700 transition-colors z-10">
                   {item.title}
                 </h4>
 
@@ -239,7 +239,7 @@ const LogoDesign: React.FC = () => {
                 </div>
 
                 {/* Hover Maximize Pill */}
-                <div className="absolute bottom-4 inset-x-4 py-2 rounded-lg bg-white/10 backdrop-blur-md text-xs text-white opacity-0 group-hover:opacity-100 transition-all transform translate-y-2 group-hover:translate-y-0 flex items-center justify-center gap-1.5 z-10">
+                <div className="absolute bottom-4 inset-x-4 py-2 rounded-lg bg-slate-900/90 backdrop-blur-md text-xs text-white opacity-0 group-hover:opacity-100 transition-all transform translate-y-2 group-hover:translate-y-0 flex items-center justify-center gap-1.5 z-10">
                   <Maximize2 className="w-3.5 h-3.5" />
                   <span>Click to Preview Lightbox</span>
                 </div>
@@ -262,7 +262,7 @@ const LogoDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           NEW: LOGO DESIGN PRICING
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950/60 border-t border-white/[0.06]">
+      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-50/85 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             badge="Transparent Pricing"
@@ -340,13 +340,13 @@ const LogoDesign: React.FC = () => {
                     key={plan.id}
                     className={`relative flex flex-col rounded-3xl border p-8 transition-all duration-300 ${
                       plan.isPopular
-                        ? 'bg-gradient-to-b from-purple-950/60 to-midnight-900/80 border-purple-500/50 shadow-[0_0_40px_rgba(139,92,246,0.2)]'
-                        : 'bg-midnight-900/60 border-white/[0.08] hover:border-purple-500/30 hover:shadow-[0_8px_30px_rgba(139,92,246,0.10)]'
+                        ? 'bg-gradient-to-b from-purple-50/90 to-white border-purple-300 shadow-[0_14px_40px_rgba(139,92,246,0.12)]'
+                        : 'bg-white border-slate-200/90 shadow-xs hover:border-purple-300 hover:shadow-[0_10px_30px_rgba(139,92,246,0.1)]'
                     }`}
                   >
                     {plan.isPopular && (
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                        <span className="px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-lg shadow-purple-600/40">
+                        <span className="px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-lg shadow-purple-600/30">
                           Recommended
                         </span>
                       </div>
@@ -354,16 +354,16 @@ const LogoDesign: React.FC = () => {
 
                     {/* Plan Header */}
                     <div className="mb-6">
-                      <h3 className={`text-lg font-bold mb-1 ${plan.isPopular ? 'text-purple-300' : 'text-white'}`}>
+                      <h3 className={`text-lg font-bold mb-1 ${plan.isPopular ? 'text-purple-700' : 'text-slate-900'}`}>
                         {plan.name}
                       </h3>
-                      <p className="text-xs text-slate-400 leading-relaxed">{plan.description}</p>
+                      <p className="text-xs text-slate-600 leading-relaxed">{plan.description}</p>
                     </div>
 
                     {/* Price */}
-                    <div className="mb-7 pb-7 border-b border-white/[0.08]">
+                    <div className="mb-7 pb-7 border-b border-slate-200/80">
                       <div className="flex items-end gap-2">
-                        <span className="text-4xl font-extrabold text-white tracking-tight">{plan.price}</span>
+                        <span className="text-4xl font-extrabold text-slate-900 tracking-tight">{plan.price}</span>
                         {plan.period && (
                           <span className="text-sm text-slate-500 mb-1">{plan.period}</span>
                         )}
@@ -374,8 +374,8 @@ const LogoDesign: React.FC = () => {
                     <ul className="space-y-3 mb-8 flex-1">
                       {plan.features.map((feature) => (
                         <li key={feature} className="flex items-start gap-2.5">
-                          <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? 'text-purple-400' : 'text-purple-500'}`} />
-                          <span className="text-sm text-slate-300">{feature}</span>
+                          <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? 'text-purple-600' : 'text-purple-500'}`} />
+                          <span className="text-sm text-slate-700">{feature}</span>
                         </li>
                       ))}
                     </ul>
@@ -385,8 +385,8 @@ const LogoDesign: React.FC = () => {
                       to={`/contact?service=${encodeURIComponent(plan.serviceParam)}`}
                       className={`w-full py-3.5 rounded-xl font-semibold text-sm text-center transition-all flex items-center justify-center gap-2 ${
                         plan.isPopular
-                          ? 'bg-gradient-to-r from-purple-600 via-indigo-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white shadow-lg shadow-purple-600/30'
-                          : 'bg-white/[0.04] hover:bg-purple-600/20 text-purple-300 hover:text-white border border-purple-500/30'
+                          ? 'bg-gradient-to-r from-purple-600 via-indigo-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white shadow-lg shadow-purple-600/25'
+                          : 'bg-purple-50/80 hover:bg-purple-600 text-purple-700 hover:text-white border border-purple-200 hover:border-purple-600'
                       }`}
                     >
                       <span>{plan.ctaText}</span>
@@ -403,22 +403,22 @@ const LogoDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           5. CTA TO ORDER LOGO DESIGN
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 bg-midnight-950/80 border-t border-white/[0.06]">
-        <div className="max-w-4xl mx-auto text-center rounded-3xl border border-white/10 bg-gradient-to-br from-purple-950/40 via-midnight-900 to-indigo-950/30 p-10 sm:p-14 backdrop-blur-xl">
-          <span className="text-xs font-semibold uppercase tracking-wider text-purple-400 mb-2 block">
+      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
+        <div className="max-w-4xl mx-auto text-center rounded-3xl border border-slate-200/90 bg-gradient-to-br from-purple-50/70 via-white to-indigo-50/70 p-10 sm:p-14 backdrop-blur-xl shadow-[0_20px_50px_rgba(15,23,42,0.07)]">
+          <span className="text-xs font-semibold uppercase tracking-wider text-purple-600 mb-2 block">
             Brand Identity
           </span>
-          <h3 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+          <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
             Ready to Give Your Brand an Iconic Face?
           </h3>
-          <p className="text-slate-300 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
+          <p className="text-slate-600 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
             We will collaborate on your concepts, explore bespoke typography, and deliver a logo
             system that commands instant authority.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               to="/contact?service=Logo+Design"
-              className="px-8 py-4 rounded-xl font-semibold text-white bg-gradient-to-r from-purple-600 via-indigo-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 shadow-lg shadow-purple-600/30 transition-all flex items-center gap-2"
+              className="px-8 py-4 rounded-xl font-semibold text-white bg-gradient-to-r from-purple-600 via-indigo-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 shadow-lg shadow-purple-600/25 transition-all flex items-center gap-2"
             >
               <span>Request Logo Design</span>
               <ArrowRight className="w-4 h-4" />
@@ -426,7 +426,7 @@ const LogoDesign: React.FC = () => {
 
             <Link
               to="/services"
-              className="px-8 py-4 rounded-xl font-semibold text-slate-300 bg-white/[0.04] border border-white/10 hover:bg-white/[0.08] hover:text-white transition-all"
+              className="px-8 py-4 rounded-xl font-semibold text-slate-800 bg-white border border-slate-200 hover:bg-slate-50 hover:border-purple-300 hover:text-purple-700 shadow-xs transition-all"
             >
               <span>Back to Services</span>
             </Link>

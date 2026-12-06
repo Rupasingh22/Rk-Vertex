@@ -78,17 +78,17 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
       </div>
 
       {/* Content */}
-      <h3 className="relative text-xl font-bold text-white mb-3 group-hover:text-indigo-300 transition-colors duration-300">
+      <h3 className="relative text-xl font-bold text-slate-900 mb-3 group-hover:text-indigo-700 transition-colors duration-300">
         {title}
       </h3>
-      <p className="relative text-sm text-slate-400 leading-relaxed mb-6 font-light">
+      <p className="relative text-sm text-slate-600 leading-relaxed mb-6 font-light">
         {description}
       </p>
 
       {/* Link */}
       <a
         href={href}
-        className="relative inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 group-hover:text-cyan-400 transition-colors duration-300"
+        className="relative inline-flex items-center gap-2 text-sm font-semibold text-indigo-600 group-hover:text-cyan-600 transition-colors duration-300"
       >
         <span>Learn More</span>
         <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />

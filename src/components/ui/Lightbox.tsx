@@ -78,8 +78,8 @@ const Lightbox: React.FC<LightboxProps> = ({
           className="fixed inset-0 z-[100] flex items-center justify-center"
           onClick={onClose}
         >
-          {/* Dark Backdrop */}
-          <div className="absolute inset-0 bg-[#030712]/92 backdrop-blur-md" />
+          {/* Light Frosted Backdrop */}
+          <div className="absolute inset-0 bg-white/92 backdrop-blur-xl" />
 
           {/* Close Button */}
           <button
@@ -87,7 +87,7 @@ const Lightbox: React.FC<LightboxProps> = ({
               e.stopPropagation();
               onClose();
             }}
-            className="absolute top-4 right-4 z-10 p-2.5 rounded-full bg-white/10 hover:bg-indigo-500/20 hover:text-indigo-300 text-white transition-colors duration-200 border border-white/10"
+            className="absolute top-4 right-4 z-10 p-2.5 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 text-slate-700 transition-colors duration-200 border border-slate-200 shadow-sm"
             aria-label="Close lightbox"
           >
             <X className="w-6 h-6" />
@@ -100,7 +100,7 @@ const Lightbox: React.FC<LightboxProps> = ({
                 e.stopPropagation();
                 onPrev();
               }}
-              className="absolute left-4 z-10 p-3 rounded-full bg-white/10 hover:bg-indigo-500/20 hover:text-indigo-300 text-white transition-colors duration-200 border border-white/10"
+              className="absolute left-4 z-10 p-3 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 text-slate-700 transition-colors duration-200 border border-slate-200 shadow-sm"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-6 h-6" />
@@ -114,7 +114,7 @@ const Lightbox: React.FC<LightboxProps> = ({
                 e.stopPropagation();
                 onNext();
               }}
-              className="absolute right-4 z-10 p-3 rounded-full bg-white/10 hover:bg-indigo-500/20 hover:text-indigo-300 text-white transition-colors duration-200 border border-white/10"
+              className="absolute right-4 z-10 p-3 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 text-slate-700 transition-colors duration-200 border border-slate-200 shadow-sm"
               aria-label="Next image"
             >
               <ChevronRight className="w-6 h-6" />
@@ -147,14 +147,14 @@ const Lightbox: React.FC<LightboxProps> = ({
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.3, delay: 0.15 }}
-                className="mt-4 text-white text-sm md:text-base font-medium text-center"
+                className="mt-4 text-slate-900 text-sm md:text-base font-medium text-center"
               >
                 {currentImage.title}
               </motion.p>
 
               {/* Counter */}
               {images.length > 1 && (
-                <p className="mt-1 text-xs text-slate-400">
+                <p className="mt-1 text-xs text-slate-500">
                   {currentIndex + 1} / {images.length}
                 </p>
               )}

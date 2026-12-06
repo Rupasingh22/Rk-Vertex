@@ -78,13 +78,13 @@ const socialLinks: SocialLink[] = [
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative bg-[#030712]/95 backdrop-blur-xl border-t border-white/[0.08]">
+    <footer className="relative bg-slate-50/95 backdrop-blur-xl border-t border-slate-200/90">
       {/* Gradient top divider */}
-      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-500/50 to-transparent" />
-      <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-purple-500/30 to-transparent blur-sm" />
+      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-400/50 to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-purple-400/30 to-transparent blur-sm" />
 
       {/* Subtle glass overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-white/[0.02] to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-white/70 to-transparent pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         {/* Main grid */}
@@ -98,7 +98,7 @@ const Footer: React.FC = () => {
                 className="h-10 w-auto transition-transform duration-300 group-hover:scale-105"
               />
             </Link>
-            <p className="text-slate-400 text-sm leading-relaxed mb-6 max-w-xs">
+            <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-xs">
               {companyInfo.description ??
                 'We craft premium digital experiences that elevate brands and drive growth through innovative design and cutting-edge technology.'}
             </p>
@@ -113,10 +113,10 @@ const Footer: React.FC = () => {
                   rel="noopener noreferrer"
                   aria-label={social.label}
                   className="relative flex items-center justify-center w-9 h-9 rounded-lg
-                             bg-white/[0.05] border border-white/[0.08]
-                             text-slate-400 transition-all duration-300
-                             hover:text-indigo-400 hover:border-indigo-500/40
-                             hover:bg-indigo-500/10 hover:shadow-[0_0_20px_rgba(99,102,241,0.25)]"
+                             bg-white border border-slate-200/90 shadow-sm
+                             text-slate-600 transition-all duration-300
+                             hover:text-indigo-600 hover:border-indigo-300
+                             hover:bg-indigo-50 hover:shadow-[0_4px_14px_rgba(99,102,241,0.18)]"
                 >
                   {social.icon}
                 </a>
@@ -126,7 +126,7 @@ const Footer: React.FC = () => {
 
           {/* Column 2 — Quick Links */}
           <div>
-            <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-5">
+            <h3 className="text-slate-900 font-semibold text-sm uppercase tracking-wider mb-5">
               Quick Links
             </h3>
             <ul className="space-y-3">
@@ -134,8 +134,8 @@ const Footer: React.FC = () => {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="group inline-flex items-center gap-1.5 text-slate-400 text-sm
-                               transition-colors duration-300 hover:text-indigo-400"
+                    className="group inline-flex items-center gap-1.5 text-slate-600 text-sm
+                               transition-colors duration-300 hover:text-indigo-600"
                   >
                     <ArrowUpRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
                     <span>{link.label}</span>
@@ -147,7 +147,7 @@ const Footer: React.FC = () => {
 
           {/* Column 3 — Services */}
           <div>
-            <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-5">
+            <h3 className="text-slate-900 font-semibold text-sm uppercase tracking-wider mb-5">
               Our Services
             </h3>
             <ul className="space-y-3">
@@ -155,8 +155,8 @@ const Footer: React.FC = () => {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="group inline-flex items-center gap-1.5 text-slate-400 text-sm
-                               transition-colors duration-300 hover:text-indigo-400"
+                    className="group inline-flex items-center gap-1.5 text-slate-600 text-sm
+                               transition-colors duration-300 hover:text-indigo-600"
                   >
                     <ArrowUpRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
                     <span>{link.label}</span>
@@ -168,15 +168,15 @@ const Footer: React.FC = () => {
 
           {/* Column 4 — Contact */}
           <div>
-            <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-5">
+            <h3 className="text-slate-900 font-semibold text-sm uppercase tracking-wider mb-5">
               Contact Us
             </h3>
             <ul className="space-y-4">
               <li>
                 <a
                   href={`mailto:${contactInfo.email}`}
-                  className="group flex items-start gap-3 text-slate-400 text-sm
-                             transition-colors duration-300 hover:text-indigo-400"
+                  className="group flex items-start gap-3 text-slate-600 text-sm
+                             transition-colors duration-300 hover:text-indigo-600"
                 >
                   <Mail className="w-4 h-4 mt-0.5 shrink-0" />
                   <span>{contactInfo.email}</span>
@@ -185,8 +185,8 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href={`tel:${contactInfo.phone}`}
-                  className="group flex items-start gap-3 text-slate-400 text-sm
-                             transition-colors duration-300 hover:text-indigo-400"
+                  className="group flex items-start gap-3 text-slate-600 text-sm
+                             transition-colors duration-300 hover:text-indigo-600"
                 >
                   <Phone className="w-4 h-4 mt-0.5 shrink-0" />
                   <span>{contactInfo.phone}</span>
@@ -197,15 +197,15 @@ const Footer: React.FC = () => {
                   href={`https://wa.me/${contactInfo.whatsapp?.replace(/[^0-9]/g, '') ?? ''}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start gap-3 text-slate-400 text-sm
-                             transition-colors duration-300 hover:text-cyan-400"
+                  className="group flex items-start gap-3 text-slate-600 text-sm
+                             transition-colors duration-300 hover:text-cyan-600"
                 >
                   <Phone className="w-4 h-4 mt-0.5 shrink-0" />
                   <span>WhatsApp: {contactInfo.whatsapp ?? contactInfo.phone}</span>
                 </a>
               </li>
               <li>
-                <div className="flex items-start gap-3 text-slate-400 text-sm">
+                <div className="flex items-start gap-3 text-slate-600 text-sm">
                   <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
                   <span>{contactInfo.address}</span>
                 </div>
@@ -215,16 +215,16 @@ const Footer: React.FC = () => {
         </div>
 
         {/* Bottom divider */}
-        <div className="mt-14 mb-6 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+        <div className="mt-14 mb-6 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
 
         {/* Bottom bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-slate-500 text-xs">
           <p>&copy; 2024 RK Vertex. All rights reserved.</p>
           <p className="flex items-center gap-1">
             Crafted with
-            <Heart className="w-3.5 h-3.5 text-indigo-400 fill-indigo-400 animate-pulse" />
+            <Heart className="w-3.5 h-3.5 text-indigo-600 fill-indigo-600 animate-pulse" />
             by
-            <span className="text-indigo-400 font-medium">RK Vertex</span>
+            <span className="text-indigo-600 font-medium">RK Vertex</span>
           </p>
         </div>
       </div>

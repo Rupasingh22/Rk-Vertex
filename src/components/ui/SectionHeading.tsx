@@ -31,12 +31,12 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
       i % 2 === 1 ? (
         <span
           key={i}
-          className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-purple-300 to-cyan-300 font-extrabold drop-shadow-[0_0_20px_rgba(99,102,241,0.3)]"
+          className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-purple-600 to-cyan-600 font-extrabold"
         >
           {part}
         </span>
       ) : (
-        <span key={i} className="text-white">
+        <span key={i} className="text-slate-900">
           {part}
         </span>
       )
@@ -63,9 +63,9 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
               : { opacity: 0, scale: 0.8 }
           }
           transition={{ duration: 0.4, delay: 0.1 }}
-          className="inline-flex items-center gap-2 mb-4 px-4 py-1.5 text-xs font-semibold tracking-wider uppercase rounded-full bg-gradient-to-r from-indigo-500/15 via-purple-500/15 to-cyan-500/15 text-indigo-300 border border-indigo-500/30 shadow-[0_0_20px_rgba(99,102,241,0.2)]"
+          className="inline-flex items-center gap-2 mb-4 px-4 py-1.5 text-xs font-semibold tracking-wider uppercase rounded-full bg-indigo-50/90 text-indigo-700 border border-indigo-200/80 shadow-sm"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+          <span className="w-1.5 h-1.5 rounded-full bg-cyan-500 animate-pulse" />
           <span>{badge}</span>
         </motion.span>
       )}
@@ -75,7 +75,7 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
         initial={{ opacity: 0, y: 20 }}
         animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
         transition={{ duration: 0.6, delay: 0.15 }}
-        className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tight leading-tight text-white"
+        className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tight leading-tight text-slate-900"
       >
         {renderTitle()}
       </motion.h2>
@@ -86,7 +86,7 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
           initial={{ opacity: 0, y: 15 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 15 }}
           transition={{ duration: 0.6, delay: 0.25 }}
-          className={`text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed ${
+          className={`text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed ${
             align === "center" ? "mx-auto" : ""
           }`}
         >

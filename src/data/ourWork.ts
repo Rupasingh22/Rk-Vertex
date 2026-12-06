@@ -29,7 +29,7 @@ export const ourWorkProjects: WorkProject[] = [
     description:
       "A high-converting online fashion storefront engineered for speed and visual storytelling. Features dynamic collection filtering, smart product recommendations, real-time inventory synchronization, and a streamlined multi-step checkout flow.",
     image: "/images/portfolio/project-1.jpg",
-    liveUrl: "ADD_LIVE_WEBSITE_URL_1",
+    liveUrl: "https://www.rabrix.com/",
     techStack: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Stripe"],
   },
   {

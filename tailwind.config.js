@@ -10,7 +10,7 @@ export default {
       colors: {
         // Deep Midnight Navy & Charcoal Canvas
         midnight: {
-          DEFAULT: "#030712",
+          DEFAULT: "#0b1120",
           50:  "#f0f3fa",
           100: "#d9e2f5",
           200: "#b3c4eb",
@@ -19,9 +19,9 @@ export default {
           500: "#2d52ab",
           600: "#1e3d8a",
           700: "#142963",
-          800: "#0c173b",
-          900: "#060b18",
-          950: "#030712",
+          800: "#17254d",
+          900: "#11192e",
+          950: "#0b1120",
         },
         charcoal: {
           DEFAULT: "#050811",
@@ -166,10 +166,10 @@ export default {
           pink:   "#ec4899",
         },
         surface: {
-          DEFAULT: "rgba(15, 23, 42, 0.65)",
-          light:   "rgba(30, 41, 59, 0.5)",
-          medium:  "rgba(15, 23, 42, 0.8)",
-          border:  "rgba(255, 255, 255, 0.08)",
+          DEFAULT: "rgba(255, 255, 255, 0.85)",
+          light:   "rgba(248, 250, 252, 0.9)",
+          medium:  "rgba(255, 255, 255, 0.95)",
+          border:  "rgba(15, 23, 42, 0.08)",
         },
       },
 
@@ -244,9 +244,9 @@ export default {
         "glow-blue":    "0 0 25px rgba(56, 189, 248, 0.4)",
         "glow-blue-lg": "0 0 50px rgba(56, 189, 248, 0.5)",
         "glow-pink":    "0 0 25px rgba(236, 72, 153, 0.4)",
-        "soft":         "0 4px 20px rgba(0, 0, 0, 0.4)",
-        "soft-lg":      "0 10px 40px rgba(0, 0, 0, 0.6)",
-        "inner-glow":   "inset 0 0 20px rgba(99, 102, 241, 0.15)",
+        "soft":         "0 4px 20px rgba(15, 23, 42, 0.06)",
+        "soft-lg":      "0 10px 40px rgba(15, 23, 42, 0.09)",
+        "inner-glow":   "inset 0 0 20px rgba(99, 102, 241, 0.08)",
       },
 
       /* ─────────────────────── Keyframes & Animation ──────────────────── */
@@ -350,13 +350,13 @@ export default {
       backgroundImage: {
         "gradient-radial":        "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":         "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
-        "gradient-dark":          "linear-gradient(180deg, #030712 0%, #060b18 50%, #030712 100%)",
+        "gradient-dark":          "linear-gradient(180deg, #ffffff 0%, #f8fafc 50%, #ffffff 100%)",
         "gradient-brand":         "linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #38bdf8 100%)",
         "gradient-wine":          "linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #8b5cf6 100%)",
         "gradient-wine-rose":     "linear-gradient(135deg, #6366f1 0%, #38bdf8 100%)",
         "gradient-purple":        "linear-gradient(135deg, #4f46e5 0%, #8b5cf6 50%, #a855f7 100%)",
         "gradient-purple-blue":   "linear-gradient(135deg, #6366f1 0%, #38bdf8 100%)",
-        "gradient-glass":         "linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%)",
+        "gradient-glass":         "linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(248,250,252,0.75) 100%)",
         "shimmer-gradient":       "linear-gradient(90deg, transparent, rgba(99,102,241,0.2), transparent)",
       },
 
