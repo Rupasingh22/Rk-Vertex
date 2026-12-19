@@ -1,11 +1,5 @@
-import { Link } from 'react-router-dom';
-import {
-  Mail,
-  Phone,
-  MapPin,
-  ArrowUpRight,
-  Heart,
-} from 'lucide-react';
+import { Link } from "react-router-dom";
+import { Mail, Phone, MapPin, ArrowUpRight, Heart } from "lucide-react";
 import {
   InstagramIcon,
   FacebookIcon,
@@ -13,9 +7,9 @@ import {
   LinkedinIcon,
   YoutubeIcon,
   GithubIcon,
-} from './ui/SocialIcons';
-import Logo from '../assets/Logo.png';
-import { companyInfo, contactInfo } from '../data/company';
+} from "./ui/SocialIcons";
+import Logo from "../assets/Logo.png";
+import { companyInfo, contactInfo } from "../data/company";
 
 interface FooterLink {
   label: string;
@@ -29,56 +23,56 @@ interface SocialLink {
 }
 
 const quickLinks: FooterLink[] = [
-  { label: 'Home', to: '/' },
-  { label: 'About', to: '/about' },
-  { label: 'Services', to: '/services' },
-  { label: 'Contact', to: '/contact' },
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Services", to: "/services" },
+  { label: "Contact", to: "/contact" },
 ];
 
 const serviceLinks: FooterLink[] = [
-  { label: 'Website Development', to: '/services/website-development/normal' },
-  { label: 'App Development', to: '/services/application-development' },
-  { label: 'Graphic Design', to: '/services' },
-  { label: 'Logo Design', to: '/services/graphic-design/logo' },
-  { label: 'Banner Design', to: '/services/graphic-design/banner' },
+  { label: "Website Development", to: "/services/website-development/normal" },
+  { label: "App Development", to: "/services/application-development" },
+  { label: "Graphic Design", to: "/services" },
+  { label: "Logo Design", to: "/services/graphic-design/logo" },
+  { label: "Banner Design", to: "/services/graphic-design/banner" },
 ];
 
 const socialLinks: SocialLink[] = [
   {
     icon: <InstagramIcon className="w-5 h-5" />,
-    href: 'https://instagram.com',
-    label: 'Instagram',
+    href: "https://instagram.com",
+    label: "Instagram",
   },
   {
     icon: <FacebookIcon className="w-5 h-5" />,
-    href: 'https://facebook.com',
-    label: 'Facebook',
+    href: "https://facebook.com",
+    label: "Facebook",
   },
   {
     icon: <TwitterIcon className="w-5 h-5" />,
-    href: 'https://twitter.com',
-    label: 'Twitter',
+    href: "https://twitter.com",
+    label: "Twitter",
   },
   {
     icon: <LinkedinIcon className="w-5 h-5" />,
-    href: 'https://linkedin.com',
-    label: 'LinkedIn',
+    href: "https://linkedin.com",
+    label: "LinkedIn",
   },
   {
     icon: <YoutubeIcon className="w-5 h-5" />,
-    href: 'https://youtube.com',
-    label: 'YouTube',
+    href: "https://youtube.com",
+    label: "YouTube",
   },
   {
     icon: <GithubIcon className="w-5 h-5" />,
-    href: 'https://github.com',
-    label: 'GitHub',
+    href: "https://github.com",
+    label: "GitHub",
   },
 ];
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative bg-slate-50/95 backdrop-blur-xl border-t border-slate-200/90">
+    <footer className="relative bg-slate-50/95 backdrop-blur-xl border-t border-slate-200/90 font-['Manrope']">
       {/* Gradient top divider */}
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-400/50 to-transparent" />
       <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-purple-400/30 to-transparent blur-sm" />
@@ -98,9 +92,9 @@ const Footer: React.FC = () => {
                 className="h-10 w-auto transition-transform duration-300 group-hover:scale-105"
               />
             </Link>
-            <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-xs">
+            <p className="text-slate-900 text-sm leading-relaxed mb-6 max-w-xs">
               {companyInfo.description ??
-                'We craft premium digital experiences that elevate brands and drive growth through innovative design and cutting-edge technology.'}
+                "We craft premium digital experiences that elevate brands and drive growth through innovative design and cutting-edge technology."}
             </p>
 
             {/* Social icons */}
@@ -114,7 +108,7 @@ const Footer: React.FC = () => {
                   aria-label={social.label}
                   className="relative flex items-center justify-center w-9 h-9 rounded-lg
                              bg-white border border-slate-200/90 shadow-sm
-                             text-slate-600 transition-all duration-300
+                             text-slate-900 transition-all duration-300
                              hover:text-indigo-600 hover:border-indigo-300
                              hover:bg-indigo-50 hover:shadow-[0_4px_14px_rgba(99,102,241,0.18)]"
                 >
@@ -134,7 +128,7 @@ const Footer: React.FC = () => {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="group inline-flex items-center gap-1.5 text-slate-600 text-sm
+                    className="group inline-flex items-center gap-1.5 text-slate-900 text-sm
                                transition-colors duration-300 hover:text-indigo-600"
                   >
                     <ArrowUpRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
@@ -155,7 +149,7 @@ const Footer: React.FC = () => {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="group inline-flex items-center gap-1.5 text-slate-600 text-sm
+                    className="group inline-flex items-center gap-1.5 text-slate-900 text-sm
                                transition-colors duration-300 hover:text-indigo-600"
                   >
                     <ArrowUpRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
@@ -175,7 +169,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href={`mailto:${contactInfo.email}`}
-                  className="group flex items-start gap-3 text-slate-600 text-sm
+                  className="group flex items-start gap-3 text-slate-900 text-sm
                              transition-colors duration-300 hover:text-indigo-600"
                 >
                   <Mail className="w-4 h-4 mt-0.5 shrink-0" />
@@ -185,7 +179,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href={`tel:${contactInfo.phone}`}
-                  className="group flex items-start gap-3 text-slate-600 text-sm
+                  className="group flex items-start gap-3 text-slate-900 text-sm
                              transition-colors duration-300 hover:text-indigo-600"
                 >
                   <Phone className="w-4 h-4 mt-0.5 shrink-0" />
@@ -194,18 +188,20 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href={`https://wa.me/${contactInfo.whatsapp?.replace(/[^0-9]/g, '') ?? ''}`}
+                  href={`https://wa.me/${contactInfo.whatsapp?.replace(/[^0-9]/g, "") ?? ""}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start gap-3 text-slate-600 text-sm
+                  className="group flex items-start gap-3 text-slate-900 text-sm
                              transition-colors duration-300 hover:text-cyan-600"
                 >
                   <Phone className="w-4 h-4 mt-0.5 shrink-0" />
-                  <span>WhatsApp: {contactInfo.whatsapp ?? contactInfo.phone}</span>
+                  <span>
+                    WhatsApp: {contactInfo.whatsapp ?? contactInfo.phone}
+                  </span>
                 </a>
               </li>
               <li>
-                <div className="flex items-start gap-3 text-slate-600 text-sm">
+                <div className="flex items-start gap-3 text-slate-900 text-sm">
                   <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
                   <span>{contactInfo.address}</span>
                 </div>

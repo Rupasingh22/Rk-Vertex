@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Image as ImageIcon,
   CheckCircle2,
@@ -9,11 +9,11 @@ import {
   Megaphone,
   Layout,
   MousePointerClick,
-} from 'lucide-react';
-import { bannerPortfolio } from '../../data/portfolio';
-import PageHero from '../../components/ui/PageHero';
-import SectionHeading from '../../components/ui/SectionHeading';
-import Lightbox from '../../components/ui/Lightbox';
+} from "lucide-react";
+import { bannerPortfolio } from "../../data/portfolio";
+import PageHero from "../../components/ui/PageHero";
+import SectionHeading from "../../components/ui/SectionHeading";
+import Lightbox from "../../components/ui/Lightbox";
 
 const BannerDesign: React.FC = () => {
   const [lightboxOpen, setLightboxOpen] = useState<boolean>(false);
@@ -33,34 +33,36 @@ const BannerDesign: React.FC = () => {
   };
 
   const prevImage = () => {
-    setCurrentImageIndex((prev) => (prev - 1 + bannerPortfolio.length) % bannerPortfolio.length);
+    setCurrentImageIndex(
+      (prev) => (prev - 1 + bannerPortfolio.length) % bannerPortfolio.length,
+    );
   };
 
   const bannerFormats = [
     {
       icon: <Share2 className="w-6 h-6 text-pink-600" />,
-      title: 'Social Media Ad Creatives',
-      desc: 'Optimized high-impact graphics for Instagram feed/stories, Facebook carousels, and LinkedIn sponsored posts.',
+      title: "Social Media Ad Creatives",
+      desc: "Optimized high-impact graphics for Instagram feed/stories, Facebook carousels, and LinkedIn sponsored posts.",
     },
     {
       icon: <Layout className="w-6 h-6 text-purple-600" />,
-      title: 'Channel Headers & Covers',
-      desc: 'Cohesive branding banners across YouTube headers, LinkedIn company pages, Twitter/X profiles, and Facebook cover photos.',
+      title: "Channel Headers & Covers",
+      desc: "Cohesive branding banners across YouTube headers, LinkedIn company pages, Twitter/X profiles, and Facebook cover photos.",
     },
     {
       icon: <MousePointerClick className="w-6 h-6 text-cyan-600" />,
-      title: 'Google Display Network (GDN)',
-      desc: 'Standard IAB banner sizes (Leaderboard, Medium Rectangle, Skyscraper, Mobile Banner) engineered for high click-through rates (CTR).',
+      title: "Google Display Network (GDN)",
+      desc: "Standard IAB banner sizes (Leaderboard, Medium Rectangle, Skyscraper, Mobile Banner) engineered for high click-through rates (CTR).",
     },
     {
       icon: <Megaphone className="w-6 h-6 text-amber-600" />,
-      title: 'Promotional & Seasonal Sales',
-      desc: 'Eye-catching discount banners, Black Friday creatives, product launch announcements, and event web graphics.',
+      title: "Promotional & Seasonal Sales",
+      desc: "Eye-catching discount banners, Black Friday creatives, product launch announcements, and event web graphics.",
     },
   ];
 
   return (
-    <div className="relative overflow-hidden">
+    <div className="relative overflow-hidden font-['Manrope']">
       {/* ─────────────────────────────────────────────────────────────
           1. HERO
          ───────────────────────────────────────────────────────────── */}
@@ -73,9 +75,9 @@ const BannerDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           2. SERVICE INTRODUCTION
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200/80">
+      <section className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
               <span className="text-xs font-semibold uppercase tracking-wider text-pink-600 mb-3 block">
                 Visual Advertising Craft
@@ -85,34 +87,44 @@ const BannerDesign: React.FC = () => {
               </h2>
               <div className="space-y-4 text-slate-700 text-base leading-relaxed font-light">
                 <p>
-                  In paid advertising and social media feeds, you have less than two seconds to
-                  capture a viewer's attention before they scroll past. A poorly formatted banner
-                  results in wasted ad spend and diminished brand credibility.
+                  In paid advertising and social media feeds, you have less than
+                  two seconds to capture a viewer's attention before they scroll
+                  past. A poorly formatted banner results in wasted ad spend and
+                  diminished brand credibility.
                 </p>
-                <p className="text-slate-600 text-sm">
-                  We blend high-contrast typography, strategic focal points, branded color palettes,
-                  and compelling calls-to-action. Each banner campaign is delivered across standard
-                  ratios (1:1 square, 9:16 vertical story, 16:9 landscape, and IAB web banner
-                  resolutions) with pixel-level crispness.
+                <p className="text-slate-900 text-sm">
+                  We blend high-contrast typography, strategic focal points,
+                  branded color palettes, and compelling calls-to-action. Each
+                  banner campaign is delivered across standard ratios (1:1
+                  square, 9:16 vertical story, 16:9 landscape, and IAB web
+                  banner resolutions) with pixel-level crispness.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
                   <CheckCircle2 className="w-4 h-4 text-pink-600 shrink-0" />
-                  <span className="text-sm text-slate-800">Ad Network Compliant Guidelines</span>
+                  <span className="text-sm text-slate-800">
+                    Ad Network Compliant Guidelines
+                  </span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
                   <CheckCircle2 className="w-4 h-4 text-pink-600 shrink-0" />
-                  <span className="text-sm text-slate-800">High-Resolution Retina Exports</span>
+                  <span className="text-sm text-slate-800">
+                    High-Resolution Retina Exports
+                  </span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
                   <CheckCircle2 className="w-4 h-4 text-pink-600 shrink-0" />
-                  <span className="text-sm text-slate-800">Consistent Brand Typography</span>
+                  <span className="text-sm text-slate-800">
+                    Consistent Brand Typography
+                  </span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-xs">
                   <CheckCircle2 className="w-4 h-4 text-pink-600 shrink-0" />
-                  <span className="text-sm text-slate-800">Organized PSD/Figma Deliverables</span>
+                  <span className="text-sm text-slate-800">
+                    Organized PSD/Figma Deliverables
+                  </span>
                 </div>
               </div>
             </div>
@@ -127,8 +139,12 @@ const BannerDesign: React.FC = () => {
                   <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center mb-3">
                     {f.icon}
                   </div>
-                  <h4 className="text-sm font-bold text-slate-900 mb-1.5">{f.title}</h4>
-                  <p className="text-xs text-slate-600 leading-relaxed">{f.desc}</p>
+                  <h4 className="text-sm font-bold text-slate-900 mb-1.5">
+                    {f.title}
+                  </h4>
+                  <p className="text-xs text-slate-900 leading-relaxed">
+                    {f.desc}
+                  </p>
                 </div>
               ))}
             </div>
@@ -139,9 +155,9 @@ const BannerDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           3. BANNER SHOWCASE GALLERY WITH LIGHTBOX (DATA-DRIVEN)
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-50/85">
+      <section className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-slate-50/85">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
             <div>
               <span className="text-xs font-semibold uppercase tracking-wider text-pink-600 mb-2 block">
                 Visual Advertising Showcase
@@ -149,9 +165,13 @@ const BannerDesign: React.FC = () => {
               <h2 className="text-3xl sm:text-4xl font-bold text-slate-900">
                 Banner Portfolio Showcase
               </h2>
-              <p className="text-slate-600 text-sm mt-2 max-w-xl">
-                Click any banner to inspect in full-screen lightbox. Data is maintained in{' '}
-                <code className="text-pink-700 font-mono text-xs">src/data/portfolio.ts</code>.
+              <p className="text-slate-900 text-sm mt-2 max-w-xl">
+                Click any banner to inspect in full-screen lightbox. Data is
+                maintained in{" "}
+                <code className="text-pink-700 font-['Manrope'] text-xs">
+                  src/data/portfolio.ts
+                </code>
+                .
               </p>
             </div>
 
@@ -165,7 +185,7 @@ const BannerDesign: React.FC = () => {
           </div>
 
           {/* Banner Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {bannerPortfolio.map((item, idx) => (
               <div
                 key={item.title}
@@ -197,7 +217,7 @@ const BannerDesign: React.FC = () => {
                     </div>
                   </div>
 
-                  <div className="z-10 text-[10px] text-slate-500 font-mono">
+                  <div className="z-10 text-[10px] text-slate-500 font-['Manrope']">
                     File: {item.image}
                   </div>
                 </div>
@@ -233,7 +253,7 @@ const BannerDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           NEW: BANNER DESIGN PRICING
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
+      <section className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             badge="Transparent Pricing"
@@ -245,60 +265,63 @@ const BannerDesign: React.FC = () => {
           {(() => {
             const plans = [
               {
-                id: 'banner-basic',
-                name: 'Basic Banner Package',
-                price: '₹500',
-                period: '/ project',
-                description: 'High-impact promotional graphics for a focused campaign or specific social announcement.',
+                id: "banner-basic",
+                name: "Basic Banner Package",
+                price: "₹500",
+                period: "/ project",
+                description:
+                  "High-impact promotional graphics for a focused campaign or specific social announcement.",
                 features: [
-                  '2 Custom Banner Sizes (e.g. Hero + Social Ad)',
-                  '2 Creative Visual Concept Variations',
-                  'High-Resolution Web-Ready PNG & JPG',
-                  'Up to 3 Revision Rounds',
-                  'Stock Photography & Graphic Assets Included',
-                  '48–72 Hour Standard Turnaround',
+                  "2 Custom Banner Sizes (e.g. Hero + Social Ad)",
+                  "2 Creative Visual Concept Variations",
+                  "High-Resolution Web-Ready PNG & JPG",
+                  "Up to 3 Revision Rounds",
+                  "Stock Photography & Graphic Assets Included",
+                  "48–72 Hour Standard Turnaround",
                 ],
                 isPopular: false,
-                ctaText: 'Get Started',
-                serviceParam: 'Banner Design',
+                ctaText: "Get Started",
+                serviceParam: "Banner Design",
               },
               {
-                id: 'banner-professional',
-                name: 'Professional Banner Package',
-                price: '₹500',
-                period: '/ project',
-                description: 'Cohesive multi-channel ad set built for high click-through rates across all major digital advertising networks.',
+                id: "banner-professional",
+                name: "Professional Banner Package",
+                price: "₹500",
+                period: "/ project",
+                description:
+                  "Cohesive multi-channel ad set built for high click-through rates across all major digital advertising networks.",
                 features: [
-                  '5 Multi-Platform Sizes (Google, Meta, LinkedIn)',
-                  'Custom Visual Concept & Headline Typography',
-                  'Fully Editable Source Files (Figma / PSD)',
-                  'A/B Testing Variation Included',
-                  'Unlimited Design Revisions',
-                  'Platform Ad Policy Compliance Guarantee',
-                  '24–48 Hour Priority Turnaround',
+                  "5 Multi-Platform Sizes (Google, Meta, LinkedIn)",
+                  "Custom Visual Concept & Headline Typography",
+                  "Fully Editable Source Files (Figma / PSD)",
+                  "A/B Testing Variation Included",
+                  "Unlimited Design Revisions",
+                  "Platform Ad Policy Compliance Guarantee",
+                  "24–48 Hour Priority Turnaround",
                 ],
                 isPopular: true,
-                ctaText: 'Get Started',
-                serviceParam: 'Banner Design',
+                ctaText: "Get Started",
+                serviceParam: "Banner Design",
               },
               {
-                id: 'banner-premium',
-                name: 'Premium Banner Package',
-                price: '₹500',
-                period: '/ project',
-                description: 'End-to-end advertising campaign collateral for major launches, seasonal promos, or complete brand rollouts.',
+                id: "banner-premium",
+                name: "Premium Banner Package",
+                price: "₹500",
+                period: "/ project",
+                description:
+                  "End-to-end advertising campaign collateral for major launches, seasonal promos, or complete brand rollouts.",
                 features: [
-                  '10+ Multi-Channel Sizes & Story Formats',
-                  'Animated GIF / HTML5 Web Banner Variants',
-                  'Remarketing & Retargeting Ad Creatives',
-                  'All Editable Master Source Files',
-                  'Dedicated Senior Creative Designer',
-                  'Fast-Track Priority Turnaround',
-                  'Commercial Rights & Asset Cloud Storage',
+                  "10+ Multi-Channel Sizes & Story Formats",
+                  "Animated GIF / HTML5 Web Banner Variants",
+                  "Remarketing & Retargeting Ad Creatives",
+                  "All Editable Master Source Files",
+                  "Dedicated Senior Creative Designer",
+                  "Fast-Track Priority Turnaround",
+                  "Commercial Rights & Asset Cloud Storage",
                 ],
                 isPopular: false,
-                ctaText: 'Get Started',
-                serviceParam: 'Banner Design',
+                ctaText: "Get Started",
+                serviceParam: "Banner Design",
               },
             ];
 
@@ -309,8 +332,8 @@ const BannerDesign: React.FC = () => {
                     key={plan.id}
                     className={`relative flex flex-col rounded-3xl border p-8 transition-all duration-300 ${
                       plan.isPopular
-                        ? 'bg-gradient-to-b from-pink-50/90 to-white border-pink-300 shadow-[0_14px_40px_rgba(236,72,153,0.12)]'
-                        : 'bg-white border-slate-200/90 shadow-xs hover:border-pink-300 hover:shadow-[0_10px_30px_rgba(236,72,153,0.1)]'
+                        ? "bg-gradient-to-b from-pink-50/90 to-white border-pink-300 shadow-[0_14px_40px_rgba(236,72,153,0.12)]"
+                        : "bg-white border-slate-200/90 shadow-xs hover:border-pink-300 hover:shadow-[0_10px_30px_rgba(236,72,153,0.1)]"
                     }`}
                   >
                     {plan.isPopular && (
@@ -323,18 +346,26 @@ const BannerDesign: React.FC = () => {
 
                     {/* Plan Header */}
                     <div className="mb-6">
-                      <h3 className={`text-lg font-bold mb-1 ${plan.isPopular ? 'text-pink-700' : 'text-slate-900'}`}>
+                      <h3
+                        className={`text-lg font-bold mb-1 ${plan.isPopular ? "text-pink-700" : "text-slate-900"}`}
+                      >
                         {plan.name}
                       </h3>
-                      <p className="text-xs text-slate-600 leading-relaxed">{plan.description}</p>
+                      <p className="text-xs text-slate-900 leading-relaxed">
+                        {plan.description}
+                      </p>
                     </div>
 
                     {/* Price */}
                     <div className="mb-7 pb-7 border-b border-slate-200/80">
                       <div className="flex items-end gap-2">
-                        <span className="text-4xl font-extrabold text-slate-900 tracking-tight">{plan.price}</span>
+                        <span className="text-4xl font-extrabold text-slate-900 tracking-tight">
+                          {plan.price}
+                        </span>
                         {plan.period && (
-                          <span className="text-sm text-slate-500 mb-1">{plan.period}</span>
+                          <span className="text-sm text-slate-500 mb-1">
+                            {plan.period}
+                          </span>
                         )}
                       </div>
                     </div>
@@ -343,8 +374,12 @@ const BannerDesign: React.FC = () => {
                     <ul className="space-y-3 mb-8 flex-1">
                       {plan.features.map((feature) => (
                         <li key={feature} className="flex items-start gap-2.5">
-                          <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? 'text-pink-600' : 'text-pink-500'}`} />
-                          <span className="text-sm text-slate-700">{feature}</span>
+                          <CheckCircle2
+                            className={`w-4 h-4 shrink-0 mt-0.5 ${plan.isPopular ? "text-pink-600" : "text-pink-500"}`}
+                          />
+                          <span className="text-sm text-slate-700">
+                            {feature}
+                          </span>
                         </li>
                       ))}
                     </ul>
@@ -354,8 +389,8 @@ const BannerDesign: React.FC = () => {
                       to={`/contact?service=${encodeURIComponent(plan.serviceParam)}`}
                       className={`w-full py-3.5 rounded-xl font-semibold text-sm text-center transition-all flex items-center justify-center gap-2 ${
                         plan.isPopular
-                          ? 'bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 hover:from-pink-500 hover:to-indigo-500 text-white shadow-lg shadow-pink-600/25'
-                          : 'bg-pink-50/80 hover:bg-pink-600 text-pink-700 hover:text-white border border-pink-200 hover:border-pink-600'
+                          ? "bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 hover:from-pink-500 hover:to-indigo-500 text-white shadow-lg shadow-pink-600/25"
+                          : "bg-pink-50/80 hover:bg-pink-600 text-pink-700 hover:text-white border border-pink-200 hover:border-pink-600"
                       }`}
                     >
                       <span>{plan.ctaText}</span>
@@ -372,7 +407,7 @@ const BannerDesign: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           4. CTA SECTION
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 bg-slate-50/85 border-t border-slate-200/80">
+      <section className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-slate-50/85 border-t border-slate-200/80">
         <div className="max-w-4xl mx-auto text-center rounded-3xl border border-slate-200/90 bg-gradient-to-br from-pink-50/70 via-white to-purple-50/70 p-10 sm:p-14 backdrop-blur-xl shadow-[0_20px_50px_rgba(15,23,42,0.07)]">
           <span className="text-xs font-semibold uppercase tracking-wider text-pink-600 mb-2 block">
             Ad Creatives
@@ -380,9 +415,9 @@ const BannerDesign: React.FC = () => {
           <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
             Need High-Impact Marketing Creatives?
           </h3>
-          <p className="text-slate-600 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
-            Whether for an upcoming product launch, promotional sale campaign, or complete social
-            media overhaul, we design banners that convert.
+          <p className="text-slate-900 text-sm sm:text-base max-w-lg mx-auto mb-8 font-light">
+            Whether for an upcoming product launch, promotional sale campaign,
+            or complete social media overhaul, we design banners that convert.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

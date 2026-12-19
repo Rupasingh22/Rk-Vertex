@@ -82,46 +82,46 @@ export const mainServices: Service[] = [
 
 export const normalWebsiteDemos: DemoSite[] = [
   {
-    title: "Corporate Business",
+    title: "RK EVENT",
     description:
-      "A clean, professional corporate website with modern aesthetics and smooth animations.",
+"A dynamic event management website with modern aesthetics, event showcases, ticket booking, and smooth animations.",
     image: "/images/demos/normal-website-1.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_1",
+    link: "https://rk-event-snowy.vercel.app/",
   },
   {
-    title: "Creative Portfolio",
+    title: "RK REAL STATE",
     description:
-      "A visually rich portfolio site designed for creatives, freelancers, and agencies.",
+"A visually rich real estate website designed for property buyers, sellers, investors, and agencies.",
     image: "/images/demos/normal-website-2.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_2",
+    link: "https://rk-real-state.vercel.app/",
   },
   {
-    title: "Restaurant & Café",
+    title: "RK LEARNING",
     description:
-      "An appetizing restaurant website with menu integration, reservation system, and gallery.",
+"A comprehensive learning platform featuring course management, video lessons, student dashboards, interactive quizzes, and automated certificates.",
     image: "/images/demos/normal-website-3.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_3",
+    link: "https://rk-learning.vercel.app/",
   },
   {
-    title: "Healthcare & Clinic",
+    title: "RK NGO",
     description:
-      "A trustworthy healthcare website with appointment booking and patient-friendly navigation.",
+"A trusted NGO website featuring donation management, volunteer registration, fundraising campaigns, and community-focused navigation.",
     image: "/images/demos/normal-website-4.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_4",
+    link: "https://rk-ngo.vercel.app/",
   },
   {
-    title: "Education & Coaching",
+    title: "RK WEST TO WORTH",
     description:
-      "An engaging educational platform with course listings, instructor profiles, and testimonials.",
+"An innovative resale marketplace for buying and selling pre-owned products, featuring product listings, seller profiles, and affordable deals.",
     image: "/images/demos/normal-website-5.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_5",
+    link: "https://rk-west-to-worth.vercel.app/",
   },
   {
-    title: "Real Estate",
+    title: "RK FOOD",
     description:
-      "A property showcase website with listings, virtual tours, and lead capture forms.",
+"A modern food ordering website featuring restaurant listings, interactive menus, online ordering, and secure payment options.",
     image: "/images/demos/normal-website-6.jpg",
-    link: "ADD_DEMO_WEBSITE_URL_6",
+    link: "https://rk-food-ten.vercel.app/",
   },
 ];
 
@@ -129,46 +129,46 @@ export const normalWebsiteDemos: DemoSite[] = [
 
 export const ecommerceDemos: DemoSite[] = [
   {
-    title: "Fashion & Apparel",
+    title: "RK RESTURENT",
     description:
-      "A trendy fashion e-commerce store with product filtering, wishlist, and seamless checkout.",
+"A modern restaurant website featuring food menus, category filtering, online ordering, table reservations, and seamless dining experiences.",
     image: "/images/demos/ecommerce-1.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_1",
+    link: "https://rk-resturent.vercel.app/",
   },
   {
-    title: "Electronics & Gadgets",
+    title: "RK BEAUTY SALON",
     description:
-      "A feature-packed electronics store with comparison tools, reviews, and fast search.",
+"A modern beauty salon website featuring service collections, treatment details, stylist profiles, customer reviews, and seamless appointment booking.",
     image: "/images/demos/ecommerce-2.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_2",
+    link: "https://rk-beauty-salon.vercel.app/",
   },
   {
-    title: "Grocery & Organic",
+    title: "RK RENTAL",
     description:
-      "A fresh grocery delivery platform with cart management, delivery scheduling, and offers.",
+"A modern rental platform featuring property listings, category filtering, booking management, rental scheduling, and exclusive offers.",
     image: "/images/demos/ecommerce-3.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_3",
+    link: "https://rk-rental.vercel.app/",
   },
   {
-    title: "Jewelry & Accessories",
+    title: "RK BOOKS & STATIONERY",
     description:
-      "An elegant jewelry store with high-resolution imagery, zoom, and gift wrapping options.",
+"An elegant books and stationery store with detailed product previews, category filtering, wishlist, and gift wrapping options.",
     image: "/images/demos/ecommerce-4.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_4",
+    link: "https://rk-books-stationery-marketplace.vercel.app/",
   },
   {
-    title: "Furniture & Home Décor",
+    title: "RK SPORTS & FITNESS",
     description:
-      "A sophisticated furniture store with room previews, dimensions, and delivery tracking.",
+"A dynamic sports and fitness store with product showcases, equipment details, workout essentials, and delivery tracking.",
     image: "/images/demos/ecommerce-5.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_5",
+    link: "https://rk-sports-fitness-marketplace.vercel.app/",
   },
   {
-    title: "Multi-Vendor Marketplace",
+    title: "RK AUTOMOBILE MARKETPLACE",
     description:
-      "A scalable multi-vendor marketplace with seller dashboards, ratings, and order management.",
+"A scalable automobile marketplace Website with vehicle listings, seller profiles, ratings, and vehicle inquiry management.",
     image: "/images/demos/ecommerce-6.jpg",
-    link: "ADD_DEMO_ECOMMERCE_URL_6",
+    link: "https://rk-automobile-marketplace.vercel.app/",
   },
 ];
 

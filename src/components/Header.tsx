@@ -273,10 +273,11 @@ const Header: React.FC = () => {
 
   return (
     <header
-      className={`glass-nav fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled
+      className={`glass-nav fixed top-0 left-0 w-full z-50 font-['Manrope'] transition-all duration-300 ${
+        scrolled
           ? "bg-white/95 backdrop-blur-2xl shadow-lg shadow-slate-900/[0.06] border-b border-slate-200"
           : "bg-white/80 backdrop-blur-md border-b border-slate-200/70"
-        }`}
+      }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
@@ -304,10 +305,11 @@ const Header: React.FC = () => {
                   <div className="flex items-center">
                     <Link
                       to={link.to}
-                      className={`pl-4 pr-1 py-2 rounded-l-lg text-sm font-medium transition-colors duration-200 ${isActive(link.to)
+                      className={`pl-4 pr-1 py-2 rounded-l-lg text-sm font-medium transition-colors duration-200 ${
+                        isActive(link.to)
                           ? "text-indigo-600 font-semibold"
-                          : "text-slate-600 hover:text-slate-900"
-                        }`}
+                          : "text-slate-900 hover:text-indigo-600"
+                      }`}
                     >
                       {link.label}
                     </Link>
@@ -316,14 +318,16 @@ const Header: React.FC = () => {
                       onClick={toggleDropdown}
                       aria-label="Toggle Services dropdown"
                       aria-expanded={dropdownOpen}
-                      className={`pl-0.5 pr-3 py-2 rounded-r-lg transition-colors duration-200 ${isActive(link.to)
+                      className={`pl-0.5 pr-3 py-2 rounded-r-lg transition-colors duration-200 ${
+                        isActive(link.to)
                           ? "text-indigo-600"
-                          : "text-slate-600 hover:text-slate-900"
-                        }`}
+                          : "text-slate-900 hover:text-indigo-600"
+                      }`}
                     >
                       <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""
-                          }`}
+                        className={`w-4 h-4 transition-transform duration-200 ${
+                          dropdownOpen ? "rotate-180" : ""
+                        }`}
                       />
                     </button>
                   </div>
@@ -435,10 +439,11 @@ const Header: React.FC = () => {
                 <Link
                   key={link.label}
                   to={link.to}
-                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${isActive(link.to)
+                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${
+                    isActive(link.to)
                       ? "text-indigo-600 font-semibold"
-                      : "text-slate-600 hover:text-slate-900"
-                    }`}
+                      : "text-slate-900 hover:text-indigo-600"
+                  }`}
                 >
                   {link.label}
                 </Link>
@@ -461,7 +466,7 @@ const Header: React.FC = () => {
               onClick={() =>
                 mobileOpen ? closeMobileMenu() : setMobileOpen(true)
               }
-              className="lg:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+              className="lg:hidden p-2 rounded-lg text-slate-900 hover:text-indigo-600 hover:bg-slate-100 transition-colors"
               aria-label="Toggle menu"
             >
               {mobileOpen ? (
@@ -498,7 +503,7 @@ const Header: React.FC = () => {
               </Link>
               <button
                 onClick={closeMobileMenu}
-                className="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+                className="p-2 rounded-lg text-slate-900 hover:text-indigo-600 hover:bg-slate-100 transition-colors"
                 aria-label="Close menu"
               >
                 <X className="w-6 h-6" />
@@ -524,15 +529,17 @@ const Header: React.FC = () => {
                           return !prev;
                         });
                       }}
-                      className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-lg font-medium transition-colors ${isActive(link.to)
+                      className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-lg font-medium transition-colors ${
+                        isActive(link.to)
                           ? "text-indigo-600 bg-indigo-50"
                           : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
-                        }`}
+                      }`}
                     >
                       {link.label}
                       <ChevronDown
-                        className={`w-5 h-5 transition-transform duration-300 ${servicesExpanded ? "rotate-180" : ""
-                          }`}
+                        className={`w-5 h-5 transition-transform duration-300 ${
+                          servicesExpanded ? "rotate-180" : ""
+                        }`}
                       />
                     </button>
 
@@ -607,7 +614,7 @@ const Header: React.FC = () => {
                                         <Link
                                           to={sub.to}
                                           onClick={() => setMobileOpen(false)}
-                                          className="flex items-center gap-2 text-sm text-slate-600 hover:text-indigo-600 py-1.5 transition-colors"
+                                          className="flex items-center gap-2 text-sm text-slate-900 hover:text-indigo-600 py-1.5 transition-colors"
                                         >
                                           {subItemIcon(sub.to)}
                                           {sub.label}
@@ -634,10 +641,11 @@ const Header: React.FC = () => {
                     <Link
                       to={link.to}
                       onClick={() => setMobileOpen(false)}
-                      className={`block px-4 py-3 rounded-xl text-lg font-medium transition-colors ${isActive(link.to)
+                      className={`block px-4 py-3 rounded-xl text-lg font-medium transition-colors ${
+                        isActive(link.to)
                           ? "text-indigo-600 bg-indigo-50"
                           : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
-                        }`}
+                      }`}
                     >
                       {link.label}
                     </Link>

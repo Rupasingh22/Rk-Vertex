@@ -1,5 +1,5 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 import {
   Globe,
   Smartphone,
@@ -11,13 +11,13 @@ import {
   ShoppingBag,
   Laptop,
   Image as ImageIcon,
-} from 'lucide-react';
-import { mainServices } from '../data/services';
-import PageHero from '../components/ui/PageHero';
+} from "lucide-react";
+import { mainServices } from "../data/services";
+import PageHero from "../components/ui/PageHero";
 
 const Services: React.FC = () => {
   return (
-    <div className="relative overflow-hidden">
+    <div className="relative overflow-hidden font-['Manrope']">
       {/* ─────────────────────────────────────────────────────────────
           1. HERO
          ───────────────────────────────────────────────────────────── */}
@@ -30,7 +30,7 @@ const Services: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           2. INTERACTIVE SERVICE HIERARCHY OVERVIEW
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-12 px-4 sm:px-6 lg:px-8 -mt-10 sm:-mt-16 z-20">
+      <section className="relative py-8 px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 z-20">
         <div className="max-w-7xl mx-auto">
           <div className="p-6 sm:p-8 rounded-3xl border border-slate-200/90 bg-white/95 backdrop-blur-2xl shadow-[0_20px_50px_rgba(15,23,42,0.08)]">
             <div className="text-center mb-6">
@@ -52,7 +52,9 @@ const Services: React.FC = () => {
                   <div className="w-9 h-9 rounded-lg bg-indigo-50 border border-indigo-200/70 text-indigo-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                     <Laptop className="w-5 h-5" />
                   </div>
-                  <div className="text-xs text-indigo-600 font-mono">Web Dev</div>
+                  <div className="text-xs text-indigo-600 font-mono">
+                    Web Dev
+                  </div>
                   <div className="text-sm font-bold text-slate-900 mt-0.5 group-hover:text-indigo-700">
                     Normal Websites
                   </div>
@@ -72,7 +74,9 @@ const Services: React.FC = () => {
                   <div className="w-9 h-9 rounded-lg bg-purple-50 border border-purple-200/70 text-purple-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                     <ShoppingBag className="w-5 h-5" />
                   </div>
-                  <div className="text-xs text-purple-600 font-mono">Web Dev</div>
+                  <div className="text-xs text-purple-600 font-mono">
+                    Web Dev
+                  </div>
                   <div className="text-sm font-bold text-slate-900 mt-0.5 group-hover:text-purple-700">
                     E-Commerce Stores
                   </div>
@@ -92,7 +96,9 @@ const Services: React.FC = () => {
                   <div className="w-9 h-9 rounded-lg bg-cyan-50 border border-cyan-200/70 text-cyan-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                     <Smartphone className="w-5 h-5" />
                   </div>
-                  <div className="text-xs text-cyan-600 font-mono">Mobile & SaaS</div>
+                  <div className="text-xs text-cyan-600 font-mono">
+                    Mobile & SaaS
+                  </div>
                   <div className="text-sm font-bold text-slate-900 mt-0.5 group-hover:text-cyan-700">
                     App Development
                   </div>
@@ -112,7 +118,9 @@ const Services: React.FC = () => {
                   <div className="w-9 h-9 rounded-lg bg-indigo-50 border border-indigo-200/70 text-indigo-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                     <PenTool className="w-5 h-5" />
                   </div>
-                  <div className="text-xs text-indigo-600 font-mono">Graphic Design</div>
+                  <div className="text-xs text-indigo-600 font-mono">
+                    Graphic Design
+                  </div>
                   <div className="text-sm font-bold text-slate-900 mt-0.5 group-hover:text-indigo-700">
                     Logo Systems
                   </div>
@@ -132,7 +140,9 @@ const Services: React.FC = () => {
                   <div className="w-9 h-9 rounded-lg bg-cyan-50 border border-cyan-200/70 text-cyan-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                     <ImageIcon className="w-5 h-5" />
                   </div>
-                  <div className="text-xs text-cyan-600 font-mono">Graphic Design</div>
+                  <div className="text-xs text-cyan-600 font-mono">
+                    Graphic Design
+                  </div>
                   <div className="text-sm font-bold text-slate-900 mt-0.5 group-hover:text-cyan-700">
                     Banner Creatives
                   </div>
@@ -150,8 +160,8 @@ const Services: React.FC = () => {
       {/* ─────────────────────────────────────────────────────────────
           3. PRIMARY SERVICES DEEP DIVE
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto space-y-20">
+      <section className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto space-y-10">
           {/* Service 1: Website Development */}
           <div className="relative rounded-3xl border border-slate-200/90 bg-white p-8 sm:p-12 shadow-[0_8px_30px_rgba(15,23,42,0.05)] hover:border-indigo-300 transition-all">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -165,7 +175,7 @@ const Services: React.FC = () => {
                   Website Development
                 </h3>
 
-                <p className="text-slate-600 text-base leading-relaxed mb-6 font-light">
+                <p className="text-slate-900 text-base leading-relaxed mb-6 font-light">
                   {mainServices[0].description}
                 </p>
 
@@ -183,7 +193,8 @@ const Services: React.FC = () => {
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </div>
                     <p className="text-xs text-slate-500 mt-1">
-                      Corporate, portfolio, restaurant, clinic, & real estate sites.
+                      Corporate, portfolio, restaurant, clinic, & real estate
+                      sites.
                     </p>
                   </Link>
 
@@ -222,10 +233,15 @@ const Services: React.FC = () => {
 
               {/* Features List */}
               <div className="lg:col-span-6 rounded-2xl bg-slate-50/90 border border-slate-200/80 p-6 sm:p-8">
-                <h4 className="text-base font-bold text-slate-900 mb-4">Included Specifications</h4>
+                <h4 className="text-base font-bold text-slate-900 mb-4">
+                  Included Specifications
+                </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {mainServices[0].features.map((feat) => (
-                    <div key={feat} className="flex items-center gap-2.5 text-xs text-slate-700">
+                    <div
+                      key={feat}
+                      className="flex items-center gap-2.5 text-xs text-slate-700"
+                    >
                       <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0" />
                       <span>{feat}</span>
                     </div>
@@ -248,7 +264,7 @@ const Services: React.FC = () => {
                   Application Development
                 </h3>
 
-                <p className="text-slate-600 text-base leading-relaxed mb-6 font-light">
+                <p className="text-slate-900 text-base leading-relaxed mb-6 font-light">
                   {mainServices[1].description}
                 </p>
 
@@ -257,9 +273,10 @@ const Services: React.FC = () => {
                     <div className="text-sm font-bold text-slate-900 mb-1">
                       Cross-Platform Android & iOS Mobile Apps
                     </div>
-                    <p className="text-xs text-slate-600 leading-relaxed">
-                      High-performance mobile architectures deployed to Google Play Store and Apple
-                      App Store with smooth animations and offline data sync.
+                    <p className="text-xs text-slate-900 leading-relaxed">
+                      High-performance mobile architectures deployed to Google
+                      Play Store and Apple App Store with smooth animations and
+                      offline data sync.
                     </p>
                   </div>
 
@@ -267,9 +284,10 @@ const Services: React.FC = () => {
                     <div className="text-sm font-bold text-slate-900 mb-1">
                       Web Applications & Custom SaaS Platforms
                     </div>
-                    <p className="text-xs text-slate-600 leading-relaxed">
-                      Dynamic web applications, business dashboards, user role systems, and API
-                      integrations that automate company workflows.
+                    <p className="text-xs text-slate-900 leading-relaxed">
+                      Dynamic web applications, business dashboards, user role
+                      systems, and API integrations that automate company
+                      workflows.
                     </p>
                   </div>
                 </div>
@@ -285,10 +303,15 @@ const Services: React.FC = () => {
 
               {/* Features List */}
               <div className="lg:col-span-6 rounded-2xl bg-slate-50/90 border border-slate-200/80 p-6 sm:p-8">
-                <h4 className="text-base font-bold text-slate-900 mb-4">Included Specifications</h4>
+                <h4 className="text-base font-bold text-slate-900 mb-4">
+                  Included Specifications
+                </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {mainServices[1].features.map((feat) => (
-                    <div key={feat} className="flex items-center gap-2.5 text-xs text-slate-700">
+                    <div
+                      key={feat}
+                      className="flex items-center gap-2.5 text-xs text-slate-700"
+                    >
                       <CheckCircle2 className="w-4 h-4 text-cyan-600 shrink-0" />
                       <span>{feat}</span>
                     </div>
@@ -311,7 +334,7 @@ const Services: React.FC = () => {
                   Graphic Design
                 </h3>
 
-                <p className="text-slate-600 text-base leading-relaxed mb-6 font-light">
+                <p className="text-slate-900 text-base leading-relaxed mb-6 font-light">
                   {mainServices[2].description}
                 </p>
 
@@ -329,7 +352,8 @@ const Services: React.FC = () => {
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </div>
                     <p className="text-xs text-slate-500 mt-1">
-                      Custom logos, typography, vector branding & identity books.
+                      Custom logos, typography, vector branding & identity
+                      books.
                     </p>
                   </Link>
 
@@ -345,7 +369,8 @@ const Services: React.FC = () => {
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </div>
                     <p className="text-xs text-slate-500 mt-1">
-                      Social media ads, marketing headers, billboard & web banners.
+                      Social media ads, marketing headers, billboard & web
+                      banners.
                     </p>
                   </Link>
                 </div>
@@ -368,10 +393,15 @@ const Services: React.FC = () => {
 
               {/* Features List */}
               <div className="lg:col-span-6 rounded-2xl bg-slate-50/90 border border-slate-200/80 p-6 sm:p-8">
-                <h4 className="text-base font-bold text-slate-900 mb-4">Included Specifications</h4>
+                <h4 className="text-base font-bold text-slate-900 mb-4">
+                  Included Specifications
+                </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {mainServices[2].features.map((feat) => (
-                    <div key={feat} className="flex items-center gap-2.5 text-xs text-slate-700">
+                    <div
+                      key={feat}
+                      className="flex items-center gap-2.5 text-xs text-slate-700"
+                    >
                       <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0" />
                       <span>{feat}</span>
                     </div>
@@ -394,9 +424,9 @@ const Services: React.FC = () => {
           <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">
             Need a Custom Mix of Services?
           </h3>
-          <p className="text-slate-600 text-sm sm:text-base max-w-xl mx-auto mb-8 font-light">
-            Many of our clients combine website development, custom mobile applications, and complete
-            branding for a unified product launch.
+          <p className="text-slate-900 text-sm sm:text-base max-w-xl mx-auto mb-8 font-light">
+            Many of our clients combine website development, custom mobile
+            applications, and complete branding for a unified product launch.
           </p>
           <Link
             to="/contact"

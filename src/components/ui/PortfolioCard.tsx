@@ -99,7 +99,7 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({
         </h3>
 
         {/* Description */}
-        <p className="text-sm text-slate-600 leading-relaxed mb-5 line-clamp-2">
+        <p className="text-sm text-slate-900 leading-relaxed mb-5 line-clamp-2">
           {description}
         </p>
 
@@ -108,7 +108,7 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({
           {tags.map((tag) => (
             <span
               key={tag}
-              className="px-2.5 py-0.5 text-xs font-medium rounded-md bg-slate-100 text-slate-600 border border-slate-200/80"
+              className="px-2.5 py-0.5 text-xs font-medium rounded-md bg-slate-100 text-slate-900 border border-slate-200/80"
             >
               {tag}
             </span>

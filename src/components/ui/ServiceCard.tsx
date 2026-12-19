@@ -81,7 +81,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
       <h3 className="relative text-xl font-bold text-slate-900 mb-3 group-hover:text-indigo-700 transition-colors duration-300">
         {title}
       </h3>
-      <p className="relative text-sm text-slate-600 leading-relaxed mb-6 font-light">
+      <p className="relative text-sm text-slate-900 leading-relaxed mb-6 font-light">
         {description}
       </p>
 

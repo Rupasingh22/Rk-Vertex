@@ -112,7 +112,7 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, badge }) => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-light"
+          className="text-lg md:text-xl text-slate-900 max-w-3xl mx-auto leading-relaxed font-light"
         >
           {subtitle}
         </motion.p>

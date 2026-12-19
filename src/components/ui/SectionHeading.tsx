@@ -86,7 +86,7 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
           initial={{ opacity: 0, y: 15 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 15 }}
           transition={{ duration: 0.6, delay: 0.25 }}
-          className={`text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed ${
+          className={`text-base sm:text-lg text-slate-900 max-w-2xl leading-relaxed ${
             align === "center" ? "mx-auto" : ""
           }`}
         >
