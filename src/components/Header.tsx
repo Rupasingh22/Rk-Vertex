@@ -272,7 +272,8 @@ const Header: React.FC = () => {
   /* ================================================================ */
 
   return (
-    <header
+    <>
+      <header
       className={`glass-nav fixed top-0 left-0 w-full z-50 font-['Manrope'] transition-all duration-300 ${
         scrolled
           ? "bg-white/95 backdrop-blur-2xl shadow-lg shadow-slate-900/[0.06] border-b border-slate-200"
@@ -478,6 +479,7 @@ const Header: React.FC = () => {
           </div>
         </div>
       </div>
+      </header>
 
       {/* ═══════════════════════════════════════════════════════════════ */}
       {/*  Mobile Menu                                                   */}
@@ -490,7 +492,7 @@ const Header: React.FC = () => {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="fixed inset-0 top-0 z-40 bg-white/98 backdrop-blur-2xl lg:hidden overflow-y-auto border-l border-slate-200"
+            className="fixed inset-0 top-0 z-[60] font-['Manrope'] bg-white/98 backdrop-blur-2xl lg:hidden overflow-y-auto border-l border-slate-200"
           >
             {/* close button at the top */}
             <div className="flex items-center justify-between px-4 h-16 border-b border-slate-200">
@@ -674,7 +676,7 @@ const Header: React.FC = () => {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 };
 
